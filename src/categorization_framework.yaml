@@ -1,0 +1,314 @@
+# X.com Bookmarks Categorization Framework
+# This file defines the categorization system for bookmarked threads
+
+categories:
+  # Technology & Development
+  - name: "AI & Machine Learning"
+    keywords:
+      - "artificial intelligence"
+      - "machine learning"
+      - "deep learning"
+      - "neural network"
+      - "LLM"
+      - "GPT"
+      - "Claude"
+      - "Gemini"
+      - "ChatGPT"
+      - "openai"
+      - "huggingface"
+      - "pytorch"
+      - "tensorflow"
+      - "langchain"
+      - "vector database"
+      - "embedding"
+      - "transformer"
+      - "diffusion model"
+      - "stable diffusion"
+      - "midjourney"
+      - "dalle"
+      - "text generation"
+      - "image generation"
+      - "人工智能"
+      - "机器学习"
+      - "深度学习"
+      - "大语言模型"
+    priority: high
+
+  - name: "Programming & Development"
+    keywords:
+      - "programming"
+      - "coding"
+      - "software development"
+      - "javascript"
+      - "python"
+      - "react"
+      - "vue"
+      - "angular"
+      - "node.js"
+      - "django"
+      - "flask"
+      - "fastapi"
+      - "docker"
+      - "kubernetes"
+      - "aws"
+      - "azure"
+      - "gcp"
+      - "devops"
+      - "ci/cd"
+      - "github"
+      - "gitlab"
+      - "api"
+      - "rest"
+      - "graphql"
+      - "database"
+      - "mongodb"
+      - "postgresql"
+      - "mysql"
+      - "redis"
+      - "microservice"
+    priority: high
+
+  - name: "Web Development"
+    keywords:
+      - "frontend"
+      - "backend"
+      - "fullstack"
+      - "web development"
+      - "html"
+      - "css"
+      - "sass"
+      - "tailwind"
+      - "bootstrap"
+      - "responsive design"
+      - "mobile development"
+      - "pwa"
+      - "spa"
+      - "ssr"
+      - "jamstack"
+      - "next.js"
+      - "nuxt"
+      - "svelte"
+      - "solidjs"
+      - "vite"
+      - "webpack"
+      - "vite"
+    priority: high
+
+  # Open Source & GitHub
+  - name: "Open Source Projects"
+    keywords:
+      - "open source"
+      - "github"
+      - "repository"
+      - "fork"
+      - "star"
+      - "pull request"
+      - "issue"
+      - "commit"
+      - "branch"
+      - "merge"
+      - "opensource"
+      - "free software"
+      - "oss"
+      - "contribution"
+      - "maintainer"
+      - "license"
+      - "mit"
+      - "apache"
+      - "gpl"
+      - "bsd"
+      - "开源"
+      - "开源项目"
+    priority: high
+
+  # Design & Creative
+  - name: "Design & UX"
+    keywords:
+      - "design"
+      - "ui design"
+      - "ux design"
+      - "user experience"
+      - "user interface"
+      - "figma"
+      - "sketch"
+      - "adobe xd"
+      - "photoshop"
+      - "illustrator"
+      - "design system"
+      - "component library"
+      - "design token"
+      - "color palette"
+      - "typography"
+      - "layout"
+      - "grid system"
+      - "accessibility"
+      - "a11y"
+      - "wcag"
+    priority: medium
+
+  # Business & Productivity
+  - name: "Productivity Tools"
+    keywords:
+      - "productivity"
+      - "automation"
+      - "workflow"
+      - "task management"
+      - "project management"
+      - "notion"
+      - "airtable"
+      - "clickup"
+      - "asana"
+      - "trello"
+      - "slack"
+      - "discord"
+      - "linear"
+      - "jira"
+      - "confluence"
+      - "google workspace"
+      - "office 365"
+      - "zapier"
+      - "ifttt"
+      - "make.com"
+    priority: medium
+
+  # News & Trends
+  - name: "Tech News"
+    keywords:
+      - "tech news"
+      - "technology"
+      - "innovation"
+      - "startup"
+      - "funding"
+      - "acquisition"
+      - "launch"
+      - "release"
+      - "update"
+      - "announcement"
+      - "breaking"
+      - "trending"
+      - "viral"
+      - "techcrunch"
+      - "the verge"
+      - "wired"
+      - "arstechnica"
+    priority: medium
+
+  # Learning & Education
+  - name: "Tutorials & Learning"
+    keywords:
+      - "tutorial"
+      - "guide"
+      - "howto"
+      - "learn"
+      - "course"
+      - "education"
+      - "documentation"
+      - "example"
+      - "demo"
+      - "sample code"
+      - "best practice"
+      - "tips"
+      - "tricks"
+      - "cheatsheet"
+      - "reference"
+      - "resource"
+    priority: medium
+
+  # Tools & Software
+  - name: "Development Tools"
+    keywords:
+      - "tool"
+      - "utility"
+      - "application"
+      - "software"
+      - "platform"
+      - "service"
+      - "framework"
+      - "library"
+      - "package"
+      - "plugin"
+      - "extension"
+      - "addon"
+      - "integration"
+      - "solution"
+      - "system"
+    priority: medium
+
+  - name: "Online Courses & Resources"
+    keywords:
+      - "course"
+      - "tutorial"
+      - "guide"
+      - "resources"
+      - "learning materials"
+      - "课程"
+      - "教程"
+      - "指南"
+      - "资源"
+      - "学习资料"
+    priority: medium
+
+  # Other Categories
+  - name: "General Tech"
+    keywords:
+      - "tech"
+      - "technology"
+      - "computer"
+      - "digital"
+      - "internet"
+      - "web"
+      - "mobile"
+      - "app"
+      - "device"
+      - "hardware"
+      - "software"
+    priority: low
+
+  - name: "Business & Career"
+    keywords:
+      - "career"
+      - "job"
+      - "hiring"
+      - "interview"
+      - "salary"
+      - "remote work"
+      - "freelance"
+      - "consulting"
+      - "business"
+      - "company"
+      - "industry"
+      - "market"
+      - "strategy"
+    priority: low
+
+  - name: "Other"
+    keywords: []
+    priority: low
+
+# Category Assignment Rules
+assignment_rules:
+  - rule: "Multiple categories allowed per thread"
+    description: "A thread can belong to multiple categories if it matches multiple keyword sets"
+
+  - rule: "Priority-based assignment"
+    description: "Higher priority categories are preferred when multiple matches exist"
+
+  - rule: "Keyword matching"
+    description: "Match based on keywords in thread title and content"
+
+  - rule: "Manual review required"
+    description: "Final categorization may require manual review for accuracy"
+
+# Export Configuration
+export:
+  primary_category_only: false
+  include_all_categories: true
+  category_separator: " | "
+  sort_by_priority: true
+
+# Data Quality Rules
+quality:
+  min_content_length: 10
+  max_categories_per_thread: 3
+  require_english_content: false
+  filter_empty_content: true

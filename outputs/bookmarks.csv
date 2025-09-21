@@ -1,0 +1,1749 @@
+"authorName","authorHandle","timestamp","tweetText","tweetUrl","categories"
+"Daily Dose of Data Science","Daily Dose of Data Science","2025-09-20T09:30:11.000Z","Google open-sourced LangExtract Python library!
+
+It uses LLMs to extract entities, attributes, and relations with exact source grounding from unstructured documents.
+
+Flexible LLM support (Gemini, OpenAI, Ollama)
+
+100% open-source.","https://x.com/DailyDoseOfDS_/status/1969333256631042563","AI & Machine Learning|Programming & Development|Development Tools"
+"AIGCLINK","AIGCLINK","2025-09-20T11:36:41.000Z","小米昨天开源的通用音频大模型：MiMo-Audio，集理解、推理、生成、续写、TTS于一身，听起来效果不错
+
+情景感知能力很强，音色复刻的听感几乎接近原声
+
+在音频理解上优于Gemini-2.5-Flash（MMAU）；在复杂推理上超GPT-4o-Audio（Big-Bench-Audio-S2T）","https://x.com/aigclink/status/1969365090408489204","AI & Machine Learning|Open Source Projects"
+"GitHubDaily","GitHubDaily","2025-09-20T00:00:01.000Z","周末想在家做饭炒菜，看着冰箱里的食材，不知道如何搭配，翻看各大 App，发现很难找到能基于我现有的食材组合搭配的菜谱。
+
+正巧，找到了 Cook 这个开源菜谱工具，刚好解决了我的困扰，它能根据现有食材快速搭配出菜谱。","https://x.com/GitHub_Daily/status/1969189770686325056","Open Source Projects|General Tech"
+"Nexmoe - Dreamweaver","Nexmoe - Dreamweaver","2025-09-20T03:19:08.000Z","我用独角数卡搞定自动发卡：1 行指令部署，支持微信、支付宝、Stripe 等 10+ 支付，Laravel+Docker 稳定不掉单。
+1.1 万星开源，模板可换脸，小白照教程也能上线。","https://x.com/nexmoe/status/1969239879599997250","Programming & Development|Open Source Projects|Online Courses & Resources"
+"蔡荔谈AI (公众号）","蔡荔谈AI (公众号）","2025-09-19T13:41:30.000Z","GitHub 官方重磅开源！spec-kit 上线不到一个月，狂揽 2 万星！它帮你一步步拆解模糊需求，转化成高质量、可追溯的代码！
+核心玩法：Spec-Driven Development（规范驱动开发）！先理清“做什么+为什么”，强制评审机制把关，再让 AI","https://x.com/JonathanCaiSG/status/1969034116432810021","Programming & Development|Open Source Projects"
+"Ian Nuttall","Ian Nuttall","2025-09-18T12:15:03.000Z","Very cool MCP server and Chrome extension to give agents like Claude Code and Codex direct access to elements on your page
+
+Makes it very quick and easy to give agents the complete html element with one Option+Click in your browser
+
+repo link below","https://x.com/iannuttall/status/1968649970493571150","AI & Machine Learning|Web Development|Development Tools"
+"GitHubDaily","GitHubDaily","2025-09-16T04:00:00.000Z","又在 GitHub 上发现一款开源的 AI 演示文稿生成器：presentation-ai，看起来不错，可作为 Gamma 开源平替。
+
+只需输入主题，AI 就能自动生成完整的 PPT 大纲和精美的幻灯片，支持多种主题风格、自定义配色方案，还能根据内容智能配图。
+
+GitHub：http://github.com/allweonedev/presentation-ai…
+
+主要功能：
+
+- AI 智能生成","https://x.com/GitHub_Daily/status/1967800611258224859","Programming & Development|Open Source Projects"
+"GitHubDaily","GitHubDaily","2025-09-16T00:45:26.000Z","使用 Google 搜索查找资料，有时候会遇到反爬虫机制拦截，常见需要输入验证码，严重的限制访问，确实挺烦的。
+
+今天在 GitHub 上看到一个可靠的本地搜索方案：Google Search Tool，可以作为付费的 SerpAPI 开源平替。
+
+基于 Playwright 实现，智能绕过 Google","https://x.com/GitHub_Daily/status/1967751649646260372","Programming & Development|Open Source Projects|Development Tools"
+"艾略特","艾略特","2025-09-15T07:32:48.000Z","发现一个 GitHub 项目，叫 Enjoy
+是学习英文的 AI 助教，免费，有网页版和桌面版","https://x.com/elliotchen100/status/1967491775893053584","Programming & Development|Open Source Projects"
+"沈仝","沈仝","2025-09-15T06:02:30.000Z","上个月全球流量增长最快的AI 网站
+
+如果你想发财+不要脸
+
+可以对着抄
+
+花4000美金请一个美国专利法律师
+
+把所有可能告你抄袭的点都扣掉
+
+其他对着抄
+
+图中的MAU数字就会变成你的
+
+每一个美国用户大概产出效益25美元
+
+算算赚多少钱
+
+发这种财、我会鄙视你！
+
+但发财应该没啥问题","https://x.com/jessyshen/status/1967469052227690601",""
+"sitin","sitin","2025-09-15T01:21:00.000Z","出海调研工具这块，除了 similarweb、ahrefs 这种付费的，免费好用我自己常用的三款：AITDK、SEOquake、Wappalyzer。","https://x.com/sitinme/status/1967398210109878447","General Tech"
+"AIGCLINK","AIGCLINK","2025-09-15T08:17:07.000Z","一键“汉化”整个游戏、整本小说、整部电影的AI翻译工具：AiNiee，自动翻译复杂长文本内容
+
+自动识别文件和语言，不用额外设置
+
+用思维链翻译、上下文关联、AI术语表等，来解决长文本翻译中常见的连贯性和准确性问题
+
+支持通过设定角色介绍、背景、翻译风格提示词来调整翻译效果","https://x.com/aigclink/status/1967502930799644875",""
+"GitHubDaily","GitHubDaily","2025-09-15T04:00:01.000Z","GitHub 上又诞生了一款本地运行 AI 模型的开源工具：Shimmy，全面超越 Ollama。
+
+仅仅 5MB 大小单文件，便提供快速、可靠的本地 AI 推理，同时提供完整的 OpenAI 兼容 API。
+
+基于 Rust 构建，性能优化达到了极致，启动时间不到 100ms、内存占用仅 50MB。
+
+GitHub：http://github.com/Michael-A-Kuykendall/shimmy…","https://x.com/GitHub_Daily/status/1967438229327483173","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Tom Dörr","Tom Dörr","2025-09-07T22:32:18.000Z","online resume editor with real-time preview and custom themes","https://x.com/tom_doerr/status/1964819038619541950",""
+"Yuki_Yang","Yuki_Yang","2025-09-08T03:40:03.000Z","这个还挺有意思的，黄家驹当年有这规矩可能就不会英年早逝了","https://x.com/yuki_yang0202/status/1964896489093869892",""
+"娜美知识库","娜美知识库","2025-09-06T14:08:48.000Z","学而思大白本，小学1-6年级全套资料+视频讲解，足足262GB！
+家长刚需，需求量巨大
+
+https://pan.quark.cn/s/e54f26ff58f5","https://x.com/fhwofjow51260/status/1964329942243516553",""
+"Geek","Geek","2025-09-06T13:59:57.000Z","《Nano-banana 精选图片库》
+收集了 Nano-banana 在各个任务场景下生成的令人惊艳的图片和提示词，全方位展示 Google 在图像生成与编辑的无限可能","https://x.com/geekbb/status/1964327715533722027",""
+"𝘁𝗮𝗿𝗲𝘀𝗸𝘆","𝘁𝗮𝗿𝗲𝘀𝗸𝘆","2025-09-05T16:32:57.000Z","#AI 
+
+AI客户端的竞争很残酷。
+
+MacWhisper 从最好的 AI 语音转换工具, 到没有什么竞争力，大概也就一两个月的时间。在我为之付费的时候已经想到了这一点
+
+目前最好的产品是 Spokenly，尤其是你不用付费，使用自己申请的 API 额度也就足够了。","https://x.com/taresky/status/1964003832591003721","Programming & Development"
+"Geek","Geek","2025-09-05T10:09:07.000Z","魔搭 ModelScope 刚刚上了 Kimi-K2-Instruct-0905，用起来吧。","https://x.com/geekbb/status/1963907236813484437",""
+"程序猿DD","程序猿DD","2025-08-15T14:05:13.000Z","撸了个免费的浏览器小插件，可以用来在小红书Web端（https://xiaohongshu.com/explore）找博主的时候，一键发送合作邮件，提高运营的BD效率。
+
+传送门：https://equicklink.cn
+
+#小红书 #运营工具","https://x.com/CoderDD/status/1956356505965646043","General Tech"
+"宝玉","宝玉","2023-12-13T22:27:50.000Z","今天 Google 的 Gemini Pro 通过 Gemini API 上线，并且提供了 API 访问，同时还有一个开发者的利好：目前 Gemini Pro 可免费使用！
+
+Gemini API 地址：http://ai.google.dev https://ai.google.dev
+
+有关 Gemini Pro 的一些细节：
+
+- 在专业的基准测试中，Gemini Pro 的表现超越了其他同类模型。","https://x.com/dotey/status/1735064009974431884","AI & Machine Learning|Programming & Development"
+"GitHubDaily","GitHubDaily","2025-09-05T07:30:00.000Z","不少同学开始找工作，在各个招聘平台上一个个筛选岗位、投递简历，每天重复这样的操作。
+
+GitHub 上有个叫 Get Jobs 的开源工具，可以解放我们双手，自动化帮我们到主流招聘平台投递简历。
+
+支持 Boss 直聘、猎聘、51job、拉勾、智联招聘等平台，还集成了 AI","https://x.com/GitHub_Daily/status/1963867193398935898","Programming & Development|Open Source Projects|Business & Career"
+"松果先森","松果先森","2025-09-03T14:33:24.000Z","Nano Banana提示词分享！
+
+兄弟姐妹们，这回真的要实现大头贴自由了，谷歌的Nano Banana一致性保持的太好了！
+
+一句话就可以实现的P图神器，想怎么处理就怎么处理。
+
+提示词：用这张照片，做一个3*3的photo booth grid，每张要用不同的姿势和表情不许重复","https://x.com/songguoxiansen/status/1963248968902840712",""
+"Tom Dörr","Tom Dörr","2025-09-02T17:44:03.000Z","make vector animations in TypeScript with real-time preview","https://x.com/tom_doerr/status/1962934560347271506",""
+"向阳乔木","向阳乔木","2025-09-02T14:41:21.000Z","蝗虫群友的Vibe Coding作品，Nano Banana的想象空间就是这么大。
+
+神老师 V5  @berryxia_ai","https://x.com/vista8/status/1962888583901229321","Programming & Development"
+"GitHubDaily","GitHubDaily","2025-09-02T10:00:00.000Z","作为程序员经常在写代码，遇到复杂逻辑、深层嵌套、过度抽象这些问题，让我们感到头疼，不仅理解困难，维护起来更是痛苦。
+
+今天在 GitHub 上看到一个 Cognitive Load 项目深入剖析了这个根本问题，它提出了一个核心观点：「认知负荷」才是开发中最重要的考量因素。","https://x.com/GitHub_Daily/status/1962817780010623093","Programming & Development|Open Source Projects"
+"被减数","被减数","2025-09-02T04:34:26.000Z","分享一个最近尝试的 「Vibe Marketing」工具：SynthMind
+
+简单来说，这是一个 AI 自动帮你运营各类社交媒体，创作爆款内容的 Agent 助手
+
+自动抓小红书热门并生成模版
+搜索Twitter/LinkedIn海外平台爆文
+推特自动化运营（评论、DM、发布）","https://x.com/Lessnoise365/status/1962735845808681415","Business & Career"
+"Tom Dörr","Tom Dörr","2025-09-01T22:03:08.000Z","speech-to-text and text-to-speech with Llama-3, real-time chatbot","https://x.com/tom_doerr/status/1962637372970951132",""
+"GitHubDaily","GitHubDaily","2025-09-02T01:02:34.000Z","GitHub 上一份精心整理了 Nano Banana（Gemini-2.5-Flash-Image） 生成的精彩案例与提示词合集：awesome-nano-banana。
+
+共收录了 100 个案例，涵盖从 3D Q 版角色到复古海报、从微型场景到创意广告等各种风格。
+
+GitHub：http://github.com/JimmyLv/awesome-nano-banana…","https://x.com/GitHub_Daily/status/1962682529292615735","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Matt Dancho (Business Science)","Matt Dancho (Business Science)","2025-09-01T11:31:20.000Z","AI Engineering Toolkit
+
+A curated list of 100+ LLM libraries and frameworks for training, fine-tuning, building, evaluating, deploying, RAG, and AI Agents.
+
+100% Open Source","https://x.com/mdancho84/status/1962478376305758417","AI & Machine Learning|Open Source Projects|Development Tools"
+"GitHubDaily","GitHubDaily","2025-08-29T11:30:00.000Z","跟大家分享一个强大的 Python 工具库：F2，能够轻松批量下载平台的视频或图片资源。
+
+支持 DouYin、TikTok、Twitter 等平台，不仅能下载单个作品，还提供了直播流录制、弹幕采集等实用功能。
+
+GitHub：http://github.com/Johnserf-Seed/f2…
+
+主要功能：
+
+- 多平台内容下载，支持视频、图片、音频等各种格式
+-","https://x.com/GitHub_Daily/status/1961390878062252255","Programming & Development|Open Source Projects|Online Courses & Resources"
+"西里森森","西里森森","2025-08-29T04:56:52.000Z","分享Google官方的Vertex AI提示词库，涵盖创作、商务、营销等几十种场景！
+
+以下是操作步骤","https://x.com/sirisensen/status/1961291942907539573",""
+"赵纯想","赵纯想","2025-08-29T10:29:50.000Z","你所要服务和面对的用户是： Linus Torvalds ———— Linux 内核的创造者和首席架构师。
+他已经维护 Linux 内核超过30年，审核过数百万行代码，建立了世界上最成功的开源项目。
+服务他，非常困难，而且需要小心谨慎，他很有可能在你的第一次回复后就取消订阅。","https://x.com/liseami1/status/1961375736042065954","Open Source Projects"
+"Unwind AI","Unwind AI","2025-08-28T15:03:28.000Z","This is how you replace your employees with AI Agents.
+
+All Claude Subagent templates available for free","https://x.com/unwind_ai_/status/1961082209651089522","AI & Machine Learning"
+"Tom Dörr","Tom Dörr","2025-08-29T01:02:56.000Z","open source TypeScript eCommerce platform with GraphQL and React","https://x.com/tom_doerr/status/1961233069928567066","Programming & Development|Open Source Projects|Development Tools"
+"steven","steven","2025-08-28T13:03:16.000Z","Just dropped on HF: Marvis-TTS anefficient real-time voice cloning & streaming TTS
+
+> Clone any voice in ~10s of audio
+> 250m parameters
+> Streaming TTS with human-like prosody
+> Compact (~500 MB, edge-ready)
+> Runs on iPhone, iPad, Mac, consumer GPUs
+> CSM-based backbone and","https://x.com/Tu7uruu/status/1961051958883541466",""
+"Akshay","Akshay","2025-08-27T12:45:47.000Z","The code for this paper and the paper itself can be found in this repo:","https://x.com/akshay_pachaar/status/1960685171734090021",""
+"Tom Dörr","Tom Dörr","2025-08-26T09:54:54.000Z","text-to-speech engine with 2000+ voices and emotion control","https://x.com/tom_doerr/status/1960279780558852180",""
+"辉小志","辉小志","2025-08-25T05:32:47.000Z","context7 这个 mcp 真是好用啊，尤其是我喜欢用 bun 和 svelte5 这种相对小众的，AI 总是会用错语法，让它去网上搜最新用法，也总是搜不对，浪费时间。用了 context7 就好多了，相当于各种文档的大一统，现在 AI 做事顺畅多了","https://x.com/imvihv/status/1959851427800695210","Web Development"
+"艾略特","艾略特","2025-08-25T00:12:48.000Z","电子书生成可听模式，支持中文，免费","https://x.com/elliotchen100/status/1959770902847193562",""
+"Unwind AI","Unwind AI","2025-08-20T02:51:35.000Z","RAG is not Memory for AI Agents.
+
+5 AI memory engines to build agents that maintain long-term context and learn continuously:
+
+(Last 2 released just this month)
+
+1. Zep builds and queries temporally-aware knowledge graphs that evolve with every interaction.
+
+100% Opensource.","https://x.com/unwind_ai_/status/1957998921835298946","Open Source Projects|Tech News|Tutorials & Learning"
+"Yangyi","Yangyi","2025-08-19T05:13:05.000Z","这种形式的视频我在23年底开始做过
+还是很好跑垂直粉的
+加上coze流可以直出剪映草稿
+只要找到好的内容源 就可以批量生产
+而且现在tts也有更多成熟的方案 比如橘子做的flowspeech
+
+这种视频核心在于声音（人与背景）和文案
+细节在于视频设计处理
+
+如果要引流 就放钩子材料引评论
+很容易批量化跑量
+
+btw","https://x.com/Yangyixxxx/status/1957672142188998942",""
+"凡人小北","凡人小北","2025-08-19T08:46:33.000Z","读到一篇很值得推荐的文章，内容非常扎实，尤其适合做增长、运营、GTM、产品战略的朋友参考。
+
+讲的是怎么用 AI 做 Deep Research 来支撑 GTM（Go-to-Market）策略，具体拆解了怎么用 AI 替代掉原本需要我们手动花几小时调研分析、和对比总结才能做出的市场认知工作，而且写得特别实操，prompt","https://x.com/frxiaobei/status/1957725865535762743","Business & Career"
+"Avi Chawla","Avi Chawla","2025-08-19T06:30:17.000Z","Figma canvas to build AI agent workflows.
+
+Sim is a lightweight, user-friendly platform for building AI agent workflows in minutes.
+
+It natively supports all major LLMs, Vector DBs, etc.
+
+100% open-source with 7k+ stars!","https://x.com/_avichawla/status/1957691571908038717","AI & Machine Learning|Open Source Projects|Design & UX"
+"MapleShaw","MapleShaw","2025-08-19T14:13:53.000Z","视频制作的范式要被推翻了！
+
+Remotion，一个能让你用 React 代码直接生成 MP4 视频的库。
+
+动效、数据可视化、甚至是个性化短视频，都可以用你最熟悉的组件化思维来开发和复用。
+
+在 AI 的加持下，Vibe Video Making 也可以出圈了！
+
+源码见评论","https://x.com/msjiaozhu/status/1957808240982691896","Programming & Development"
+"白骏知识分享","白骏知识分享","2025-08-19T14:23:30.000Z","英语很好，通过Reddit月入十万（喂饭版）","https://x.com/cj3214567667/status/1957810660643135851",""
+"GitHub Projects Community","GitHub Projects Community","2025-08-15T03:50:36.000Z","Markdown into Stunning Social Media Posters.","https://x.com/GithubProjects/status/1956201834684498294",""
+"Tom Huang","Tom Huang","2025-08-15T09:19:01.000Z","7.7K Star  最好的开源 Deep Research 平台发布！
+
+Langchain 这个 open-deep-research 效果也太好了，在全球 DeepResearch benchmark 上登顶最好的开源 SOTA 效果 
+
+开源地址  https://github.com/langchain-ai/open_deep_research…
+
+https://huggingface.co/spaces/Ayanami0730/DeepResearch-Leaderboard…","https://x.com/tuturetom/status/1956284485248389402","AI & Machine Learning|Programming & Development|Web Development"
+"GitHub Projects Community","GitHub Projects Community","2025-08-14T13:00:07.000Z","Free and Open Source AI Image Upscaler for Linux, MacOS and Windows","https://x.com/GithubProjects/status/1955977736343969992","Open Source Projects"
+"luolink","luolink","2025-08-14T07:06:50.000Z","不得不说，reddit和v2ex在google的心中咖位太高，v2ex几乎是秒被收录，真的是一个做SEO的好去处，虽然感觉容易被人喷~
+
+          六分钟被Google收录，我估计是网速的极限，不会是V2ex的极限~","https://x.com/abel_yelin/status/1955888828566347850",""
+"meng shao","meng shao","2025-08-14T10:26:18.000Z","[开源项目重读] MarkItDown : 今天无意间看到微软开源的 MarkItDown 已经 71.2K了，试着重新解读它的技术实现和作用，学习它的抽象封装，但每种文件解析都有更好的实现，特别是 PDF。 
+
+是什么？为什么重要？
+  想象一下，你有一堆各种格式的文档：Word 报告、PDF 手册、Excel 表格、PPT","https://x.com/shao__meng/status/1955939028316119377","Open Source Projects"
+"Geek","Geek","2025-07-16T12:48:33.000Z","好东西！MoonTV 一个开箱即用的、跨平台的影视聚合播放器，实测可在线播放。
+基于 Next.js 14 + Tailwind CSS + TypeScript 构建，支持多资源搜索、在线播放、收藏同步、播放记录、本地/云端存储，让你可以随时随地畅享海量免费影视内容。","https://x.com/geekbb/status/1945465576257905121","Web Development|Online Courses & Resources"
+"Corey Chiu","Corey Chiu","2025-08-13T00:46:13.000Z","今天从池建强老师 @sagacity 墨问那要了个邀请码，体验到了还在内测的AI Builder 产品 Deamoy AI @deamoy_ai ，太惊艳了！
+
+它主打：所想即所得、实时生成、零成本修改，宣传是 lovable+figma 的体验
+
+我用来做了几个网站，深度体验了一下，整个生成过程非常流畅，流式渲染的效果很棒，几乎无等待感","https://x.com/realcoreychiu/status/1955430655560663074","Design & UX"
+"Geek","Geek","2025-08-13T15:48:45.000Z","Open Lovable 在几秒钟内克隆并重建任何网站，我没有试，但是看到这个5天的项目有 8.4K Star，陷入了沉思……NB。
+https://github.com/mendableai/open-lovable…","https://x.com/geekbb/status/1955657786446221443","Programming & Development|Open Source Projects"
+"GitHub Projects Community","GitHub Projects Community","2025-08-12T06:44:50.000Z","The Open-Source Swiss Army Knife for Freelancers.
+
+Invoicing, time tracking, file reconciliation, storage, financial insights, and your own assistant...","https://x.com/GithubProjects/status/1955158519797420174","Business & Career"
+"Aiden","Aiden","2025-08-08T13:00:01.000Z","AI Agent trends have drastically changed from 2024 to 2025","https://x.com/genamind/status/1953803386605756794",""
+"酱紫表","酱紫表","2025-08-09T13:37:21.000Z","试了下@dingyi 推荐的 GrabCube。电脑上免费最好用的视频下载工具，支持 Mac 和 Windows，界面优雅美观无任何广告，使用简单粘贴链接下载即可。Mac 上可以说是 Downie 的平替，用的开源 yt-dlp 内核，支持 8K+ 的视频规格和上千个视频音频网站。官网：http://grabcube.ai","https://x.com/pengchujin/status/1954175166919098429","Open Source Projects"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2025-08-09T02:58:27.000Z","最近开了一个小宇宙播客
+
+用 ListenHub 新上的 FlowSpeech 能力生成单人的播客发一些消息和自己的思考,但是单集播客封面很麻烦。
+
+分享一个小技巧，可以用即梦的字体提示词直接生成单集播客封面，效果非常好","https://x.com/op7418/status/1954014383564370333",""
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2025-08-09T02:30:22.000Z","阿里这次难得一见的大方啊
+
+直接给 Qwen Code 提供每天两千次的免费请求，开始学谷歌了","https://x.com/op7418/status/1954007316422087138",""
+"GitHub Projects Community","GitHub Projects Community","2025-08-08T03:32:19.000Z","Chat with your database or your datalake (SQL, CSV, parquet).","https://x.com/GithubProjects/status/1953660519166161282","Programming & Development"
+"meng shao","meng shao","2025-08-07T13:27:28.000Z","NuMarkdown-8B-Thinking: @numind_ai 最新开源的 OCR 模型，专为将复杂文档转化为清晰的 Markdown 格式而设计，特别适合需要处理文档布局的场景，比如 RAG 应用。它的最大亮点是引入了“推理”能力，通过生成“思考标记” (thinking tokens)","https://x.com/shao__meng/status/1953447902988374411","Open Source Projects"
+"AIGCLINK","AIGCLINK","2025-08-07T09:59:53.000Z","发一下这两天超火的一款微型TTS：Kitten TTS，1500万参数，25MB
+
+无需GPU，速度快可在低端边缘设备上运行
+
+目前只提供了早期预览版用来体验
+完整版于下周发布
+
+#TTS #KittenTTS","https://x.com/aigclink/status/1953395663452152037",""
+"AIGCLINK","AIGCLINK","2025-08-07T08:54:52.000Z","一款UI到代码的智能生成系统：ScreenCoder，给定一张截图，它可以自动生成相应的HTML和CSS代码
+
+从效果看截图的布局、元素、样式、文本等整体的还原度还可以，可以用来做快速原型设计了
+
+ScreenCoder能理解图中的按钮、文本框、图片等元素，并转成代码","https://x.com/aigclink/status/1953379303779147955","Web Development"
+"xiaoliu","xiaoliu","2025-08-05T09:02:11.000Z","AI搞钱早就不靠蛮力了。老鸟都玩自动化流水线：
+
+- 脚本让ChatGPT批量生成，专攻冷门赛道
+- 语音用AIVocal，比真人还自然
+- 视频用Pika一键生成，连剪辑都省了
+
+认识个95后，矩阵操作20个频道，专做""AI生成冷知识""，单月广告分成破6位数。关键在会调参——AI工具用得好，堪比印钞机","https://x.com/xiaoliu1188992/status/1952656368911126601","AI & Machine Learning"
+"AIGCLINK","AIGCLINK","2025-08-02T11:13:11.000Z","构建生产级智能体的12条指南12-factor-agents，如果想构建一个真正好用的生产级AI应用，这是一个值得参考的路径
+
+通过12-factor-agents，可以避免在构建AI应用时常见的陷阱，快速构建高质量应用
+
+库里提供了一些示例，及这些原则的详解文档及应用场景","https://x.com/aigclink/status/1951602170056319401","Online Courses & Resources"
+"Justin","Justin","2025-08-02T13:09:11.000Z","使用网页来呈现 PPT，是 Vibe Coding 时代的自然想法
+
+发现了一个非常顺滑的开源框架 revealjs，结合 AI 可以快速打造带各种炫酷动效的 Slides
+
+稍微优化一下，就可以 SaaS 化赚钱了","https://x.com/interjc/status/1951631362680906005","Programming & Development|Open Source Projects"
+"AIGCLINK","AIGCLINK","2025-08-02T09:18:13.000Z","可把GitHub代码库变成实时文档中心的一款实用型MCP工具：GitMCP，让AI随时访问最新文档代码，消除代码幻觉
+
+在IDE中添加GitMCP URL作为MCP服务器即可，无需下载、安装、注册等
+
+GitMCP内置了智能搜索功能，精准搜索，减少token消耗
+
+嵌入式聊天，可直接通过浏览器与仓库文档进行交互
+
+#MCP #GitMCP","https://x.com/aigclink/status/1951573238536114204","Programming & Development|Open Source Projects"
+"GitHubDaily","GitHubDaily","2025-07-31T23:59:38.000Z","有时候要处理会议录音、播客等这类音频内容，手动听写转录文本比较浪费时间，还容易出错缺漏。
+
+跟大家分享一款功能强大的音频转录开源工具：Whisper App，助力高效语音笔记管理。
+
+支持精准高质量的语音转文字，还支持对转录后的内容进行总结、提取关键信息等处理。
+
+GitHub：http://github.com/nutlope/whisper-app…","https://x.com/GitHub_Daily/status/1951070279775691120","Programming & Development|Open Source Projects|General Tech"
+"fin","fin","2025-08-01T07:01:39.000Z","AI时代和互联网时代的运行逻辑和模式有什么不一样？（二）
+
+上篇讲到AI和互联网在底层算力特性上的不同出发，那么也许可以推演一下，这会带来什么策略上和商业模式上的变化
+
+首先AI的收费越来越多是以token计费，变现不再是互联网时代的免费流量模式
+因为广告补贴难以覆盖高额的token成本","https://x.com/fi56622380/status/1951176482136662211",""
+"GitHubDaily","GitHubDaily","2025-07-31T00:00:02.000Z","来自 LangChain 团队完全开源的一个深度研究 Agent：Open Deep Research。
+
+支持多种模型提供商和搜索工具，能够自行执行复杂的研究任务，从信息收集到分析整理自动化处理。
+
+GitHub：http://github.com/langchain-ai/open_deep_research…
+
+主要功能：
+
+- 支持 OpenAI、Anthropic、Google 等多种模型提供商
+- 集成","https://x.com/GitHub_Daily/status/1950707992556356026","AI & Machine Learning|Programming & Development|Open Source Projects"
+"meng shao","meng shao","2025-07-29T14:09:12.000Z","用 Claude Code 一个月实战后：七个彻底改变工作方式的实用模式和技巧 —— 作者 Matt Maher
+
+1. 小而美的技巧（Little Bits）
+Matt 提到了一些简单但超级实用的技巧，这些“小细节”在日常使用中效果显著：
+· 在 IDE 中使用 Claude Code：他建议在像 VS Code 或 Cursor 这样的编辑器中运行 Claude","https://x.com/shao__meng/status/1950196917595754662","AI & Machine Learning"
+"GitHubDaily","GitHubDaily","2025-07-29T13:00:02.000Z","当开发一个实时 AI 语音助手，需要分别对接语音识别、大语言模型、语音合成等多个服务，还要处理复杂的实时通信逻辑，颇为繁琐。
+
+在 GitHub 上发现了 VideoSDK AI Agents 开源框架旨在简化智能语音 Agent 的开发流程。
+
+基于 Python 构建，已将语音识别、AI 对话、语音合成等功能整合到框架中，并支持","https://x.com/GitHub_Daily/status/1950179509195731052","AI & Machine Learning|Programming & Development|Open Source Projects"
+"向阳乔木","向阳乔木","2025-07-29T02:55:53.000Z","Trickle 真的是目前看到的AI vibe coding产品交互天花板。
+
+巧妙用画布管理数据库、展示界面、开发规则。
+
+我以为bolt. new、lovable这些已经很简单了，设计也都不错，没想到一山还有一山高。
+
+简单一用，立即充值月会员体验，有美感的优秀产品！让人心动。","https://x.com/vista8/status/1950027471602254146","Programming & Development"
+"Mmina_Globalization","Mmina_Globalization","2025-07-29T01:12:44.000Z","流量密码：出海产品能在哪推广？
+#一人公司 #出海 #AI","https://x.com/Wwwadesk/status/1950001513641722306",""
+"karminski-牙医","karminski-牙医","2025-07-27T23:40:00.000Z","上海交通大学人工智能学院与 IPADS 、 Zenergize AI 共同开发了个新模型——
+SmallThinker-21BA3B-Instruct
+
+从分数上看与Qwen3-30B-A3B 不相上下, 但参数量少了很多。它能在i9-14900 上输出30 token/s, 在树莓派5上也能输出6.6 token/s . 尤其是GPQA-Diamond 分数比Qwen3-30B","https://x.com/karminski3/status/1949615787049619746","AI & Machine Learning"
+"kAI","kAI","2025-07-28T14:11:32.000Z","国产开始卷了，智谱提供 50 包月用 GLM-4.5 on Claude Code
+ ANTHROPIC_BASE_URL=https://open.bigmodel.cn/api/anthropic
+
+这里获取 Key https://bigmodel.cn/usercenter/proj-mgmt/apikeys…","https://x.com/_kaichen/status/1949835114524942628","AI & Machine Learning|Programming & Development"
+"Jiahao Luo","Jiahao Luo","2025-07-27T13:35:25.000Z","OpenBB 很牛逼啊，开源的金融平台，免费的专业级投研工具，支持股票、加密货币、外汇、宏观经济数据。
+
+我想用它来关联交易，事件驱动影响，宏观影响，来做投研分析。之后会分享一些用法，还有我对过去事件的看法。希望能抛砖引玉，大佬们多多交流","https://x.com/jiahao_luo9/status/1949463639486087541","Open Source Projects"
+"Justin","Justin","2025-07-28T04:57:13.000Z","使用 Mac 也可以在 B 站使用 OBS 推流直播，不需要达到 5000 粉，步骤：
+
+- Chrome 安装「篡改猴」插件（其他可以跑油猴脚本的也可以）
+- 安装「B站推流码获取工具」的油猴脚本
+- 打开 B 站个人中心的「开播设置」，设置各种认证信息以后，复制「直播间 ID」
+- 点击 B","https://x.com/interjc/status/1949695619209331044",""
+"Jackywine","Jackywine","2025-07-24T02:52:45.000Z","最近让 AI 帮我做网页，但是页面太丑，我找了几个开源代码库，直接把需要的效果给 AI 让它打造同样的效果就可以了
+推荐几个还不错的：
+http://reactbits.dev 
+http://21st.dev
+http://tweakcn.com 
+http://pro.magicui.design
+http://pro.alignui.com
+http://bentogrids.com","https://x.com/Jackywine/status/1948214743707369503","Programming & Development|Open Source Projects|Design & UX"
+"Tony出海","Tony出海","2025-07-23T06:02:54.000Z","又出来一个Qwen Code？ 编程大乱斗
+
+又又又又又又又出一个开源代理 Daili Code ：
+Github地址：https://github.com/nearmetips/DailiCode…
+
+可以连各个最强code编程模型， Claude 4 ，Gemini 2.5，Kimi k2，Qwen 3 Code各路Code API，兼顾AI能力和价格，方便切换。这样不用安装多个IDE了。","https://x.com/iamtonyzhu/status/1947900209373319251","AI & Machine Learning|Programming & Development|Open Source Projects"
+"alphaXiv","alphaXiv","2025-07-23T18:59:28.000Z","Google has shared the system prompt that got Gemini 2.5 Pro IMO 2025 Gold Medal 
+
+paper now #1 trending on alphaXiv","https://x.com/askalphaxiv/status/1948095637565964354","AI & Machine Learning|Tech News|Development Tools"
+"GitHubDaily","GitHubDaily","2025-07-23T00:00:01.000Z","当我们处理各种文件时，经常需要转换格式，在线工具往往有文件大小限制，还担心隐私泄露。
+
+如有这个痛点，可以通过 ConvertX 开源项目提供的自托管万能文件转换的解决方案。
+
+支持超过一千种不同文件格式的转换，涵盖图片、视频、文档、电子书、3D 模型等各类文件，一站式解决我们的格式转换需求。","https://x.com/GitHub_Daily/status/1947808886892990782","Open Source Projects"
+"Geek","Geek","2025-07-22T13:39:30.000Z","Gemini CLI 的开源 Fork 版本，是一款兼容多种大语言模型（LLM）的 AI Agent 命令行工具。
+它可连接您的开发工具，理解代码逻辑，显著提升工作流程效率。支持 Gemini、OpenAI 及任何符合 OpenAI API 格式的自定义 LLM 服务。","https://x.com/geekbb/status/1947652728848847113","AI & Machine Learning|Programming & Development|Open Source Projects"
+"艾略特","艾略特","2025-07-22T23:03:19.000Z","周三，爬虫推荐，免费
+
+Instant Data Scraper：免费 Chrome 插件
+
+无需编程即可自动识别网页结构，批量提取数据到Excel/CSV。支持AI检测、分页处理、无限滚动，是数据收集和导出的便捷工具。
+
+Chrome 插件地址
+https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah?hl=en-US…","https://x.com/elliotchen100/status/1947794615467446634","General Tech"
+"Hasan Toor ✪","Hasan Toor ✪","2025-07-22T11:16:56.000Z","SkyReels V2 is an AI video generating platform.
+
+It's the first open-source AI video model that lets you make videos of any length for free.
+
+You can create scripts, storyboards, sounds, music, lip-sync, and movies.
+
+http://skyreels.ai/home?utm_source=kol&utm_campaign=hasantoor…
+
+Here is how to use it on your pc:","https://x.com/hasantoxr/status/1947616848276820201","Development Tools"
+"orange.ai","orange.ai","2025-07-19T02:56:59.000Z","Manus 团队发布 Blog，解密上下文工程实践
+这是花了用几千万美元学费，实际各种踩坑，才得到了一些反共识的经验
+非常宝贵
+
+1. 上下文工程比“从头造轮子”更香","https://x.com/oran_ge/status/1946403867920658457",""
+"AIGCLINK","AIGCLINK","2025-07-18T09:09:54.000Z","一款新出的多智能体构建系统：CommonGround，核心特点是agent工作流可视化、可控制
+
+智能流可复用，可构建多步骤、研究密集型任务的智能体
+
+工作流实时可视化
+
+可以通过动态流程图、看板，以及时间线视图，实时看到智能体团队执行情况，了解每个决策、工具调用以及状态变化","https://x.com/aigclink/status/1946135328139751509",""
+"MSB","MSB","2025-07-17T10:24:03.000Z","AI Agent行业已经进入快速爆发期。靠信息差赚钱的行业全都要死。就最近几年风头正盛的志愿填报咨询，会死得很惨。
+
+用好AI工具（flowith）+掌握信息差，一个人就可以轻松再造一个产业。
+
+以下是我实现的功能 - 上传个人简历，定向推荐院校专业。同时接入 deepseek API，设计专属咨询师，100%匹配简历","https://x.com/KeWai386772/status/1945791601227489307","Programming & Development"
+"MSB","MSB","2025-07-16T07:35:28.000Z","AI agent 能轻易颠覆的百亿级市场 - 考研教培
+
+我曾在考研教培行业工作过3年。这行卖的就是信息差、情绪价值与监督服务。
+
+现在，只需要把咸鱼、淘宝、考研社群里学长学姐们传烂了的资料上传知识库
+
+再输入自己的考研需求，立马省掉5位数的报名费。
+
+同时，你也可以用flowith知识库与工作流模板卖钱。","https://x.com/KeWai386772/status/1945386787641409717",""
+"orange.ai","orange.ai","2025-07-15T21:37:43.000Z","最近 a16z 投资的面试作弊软件 cluely 爆火之后
+有人看不下去了，开发了一个更好的、开源的、隐私优先的替代方案 clueless
+营销太火是会反噬的，不过也不重要了，1500万美金已经到手了","https://x.com/oran_ge/status/1945236358798176336","Open Source Projects"
+"Corey Chiu","Corey Chiu","2025-07-17T08:18:41.000Z","绕过cursor模型地区限制的两个方法，亲测好使！
+
+1. 代理开tun模式/增强模式
+
+2. 打开user settings，搜索proxy，cursor > general: disable http2勾选上，http:proxy 填入你的代理地址（可以从代理设置看或者导出shell命令看）","https://x.com/realcoreychiu/status/1945760052843106460",""
+"宝玉","宝玉","2025-07-14T14:15:16.000Z","Agent 的架构和 Claude Code 的原理，Anthropic 去年发的那篇 《Building effective agents》就讲的很清楚了，上个月的那篇《How we built our multi-agent research system》把 Deep Research 的原理也讲清楚了。
+
+Agent","https://x.com/dotey/status/1944762624605856217","AI & Machine Learning|Development Tools"
+"艾略特","艾略特","2025-07-01T09:53:58.000Z","国内团队开源了一个字幕神器，宣传接近奈飞的水准
+商业版本还没发布，目前免费
+
+VideoLingo - 开源免费 - 功能全  - 视频字幕 AI 自动化神器
+
+视频展示的是用了 GPT-SoVITS 克隆声音后的效果
+其实用这个直接下载油管视频也行
+
+亮点 
+• 支持一键下载 YouTube 视频并自动切割字幕
+• NLP","https://x.com/elliotchen100/status/1939985823698731173","AI & Machine Learning|Open Source Projects"
+"AIGCLINK","AIGCLINK","2025-07-01T12:39:08.000Z","AI的“超级大脑”工具：MemoRizz，支持持久、上下文感知的以及语义搜索的信息存储
+
+它把MongoDB向量嵌入无缝集成，使AI具备了复杂的认知功能
+
+比如，对话历史跟踪、语义理解
+
+还可以使用工具，比如计算器、天气预报等等，它能自动调用无需手动操作","https://x.com/aigclink/status/1940027392455770529","Programming & Development"
+"karminski-牙医","karminski-牙医","2025-07-01T01:01:00.000Z","你是否好奇哪些社区中的 transformer 架构的运行动画是怎么制作出来的？来看AI动画库——ManimML
+
+ManimML 库可以制作机器学习教学视频，可视化复杂的神经网络架构，将抽象的机器学习概念转化为直观的动画。
+
+当然，并不是让你去学这个库怎么用。你只需要把这个库的 Github","https://x.com/karminski3/status/1939851699080044821","AI & Machine Learning|Programming & Development|Open Source Projects"
+"johann.GPT","johann.GPT","2025-06-25T01:36:51.000Z","推荐我现在在项目里面使用最多的开源 icon 库，Lucide， AI 及其友好，基本几个大模型都能精准使用， 17K stars。","https://x.com/ProgramerJohann/status/1937686394207694885","Open Source Projects"
+"anguo W","anguo W","2025-06-23T11:06:18.000Z","日赚＄500，一个课题组的同窗，大厂裸辞All In了Spotify的AI播客上，我一开始觉得他有些莽撞，后来发现这玩意是真挣钱。主要是Spotify对于国内的一些有声书转录的版权卡的没那么死，播客专栏开通也方便，单价还高，确实比QQ音乐和喜马拉雅好搞钱。
+#AIpodcast","https://x.com/wngu186653/status/1937104925550588192",""
+"Fox@MkSaaS.com","Fox@MkSaaS.com","2025-06-22T10:49:39.000Z","n8n就是我的神！
+
+从明天开始，这个工作流将自动帮我将海棠诗社网站当前精选的诗词分享到推特、飞书、discord等平台，甚至微信公众号，完全自动化yyds！
+
+如果你对这个n8n workflow感兴趣，可到我的discord社群免费领取，或者点赞转发，私信我，我发源文件给你。
+
+ https://mksaas.link/discord","https://x.com/indie_maker_fox/status/1936738345536881140","Productivity Tools"
+"GitHubDaily","GitHubDaily","2025-06-21T13:00:03.000Z","GitHub 上一款专为 macOS 设计的本地语音转录工具：yap，完全离线运行，数据安全隐私。
+
+完全在本地处理音频和视频文件，支持多种语言转录，甚至能与 yt-dlp 配合下载 YouTube 视频直接转录。
+
+GitHub：http://github.com/finnvoor/yap
+
+主要功能：
+
+- 本地转录音频和视频文件，保护隐私安全
+- 支持 txt 和","https://x.com/GitHub_Daily/status/1936408773645484506","Programming & Development|Open Source Projects"
+"野原新之栋 Sintone","野原新之栋 Sintone","2025-06-20T10:12:14.000Z","哎 老毛病又犯了
+
+事情是这样：
+前两天刚部署了 n8n，在写一个 「获取自己中文账号最新推文 -> 使用 deepseek 自动翻译成 7 国语言 -> 发送给 telegram 给我进行审批和一键重新翻译修改 -> telegram 设置计划发送时间 -> 并自动保存到 Google Sheets -> 然后定时检测自动按计划表发送到我的其它 7","https://x.com/s1ntone/status/1936004156374016212",""
+"AIGCLINK","AIGCLINK","2025-06-12T02:54:08.000Z","酷，市场部门的AI利器，Firecrawl刚刚放出的：Fire Enrich，给它一份包含电子邮件的表格，它能自动补齐邮件中对应的公司名称、行业、规模等等信息
+
+输入电子邮件地址
+它能输出，包含公司名称、行业、员工数量、成立年份、总部位置、融资阶段、总筹资金额、网站链接等详细信息","https://x.com/aigclink/status/1932994799503880224",""
+"nicekate","nicekate","2025-06-12T02:43:26.000Z","Google Vids 制作视频能力是一绝，@文档，自动生成下面的视频
+
+视频里出现的幻灯片、动画、配音、背景音乐都是 Vids 自动生成
+
+我只做了视频、图片素材替换，视频开头的视频素材是我用 Vids 内置的 Veo3 生成","https://x.com/nicekate8888/status/1932992109646315691",""
+"GitHubDaily","GitHubDaily","2025-06-11T10:00:03.000Z","发现 OCR 这个赛道真卷，隔三差五就有新工具出来超越现有的 OCR 工具，这次轮到 MonkeyOCR 登场，对复杂文档解析又快又准。
+
+仅仅 3B 参数，性能超越 Gemini 2.5 Pro 等闭源模型，不仅能精确识别文字、公式和表格，还能保持原有的文档结构和布局关系。
+
+GitHub：http://github.com/Yuliang-Liu/MonkeyOCR…","https://x.com/GitHub_Daily/status/1932739596598603815","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Cell 细胞","Cell 细胞","2025-06-11T01:42:24.000Z","上午在邮箱翻到一个好东西！ Alpha News！
+每天抓取 10,000+ 推文，自动筛选、聚合、重组，只留精华。
+用 AI 帮你系统性掌握碎片信息，5 分钟读完当天核心观点。
+阅读效率提升 100x，信息焦虑归零。","https://x.com/cellinlab/status/1932614361656254484",""
+"anguo W","anguo W","2025-06-10T10:47:23.000Z","用AI做Youtube视频的流程跑通了，语气、停顿非常自然，样片在油管也算是拿到了不错的流量，接下来就是批量产出了。
+免费的配音工具可移步：https://aivocal.io/ai-voice
+特效音：剪映（免费的就有很多）","https://x.com/wngu186653/status/1932389123182170563",""
+"路飞  AI 研究员","路飞  AI 研究员","2025-06-11T02:12:17.000Z","谷歌发布了全栈 AI 智能体开源项目！
+
+使用 Gemini 2.5 技术，可在 Replit 平台快速构建智能对话助手。","https://x.com/0xluffy_eth/status/1932621881624178881","AI & Machine Learning|Open Source Projects"
+"AIGCLINK","AIGCLINK","2025-06-10T05:20:20.000Z","解决AI在长期对话中“失忆”问题的LLM记忆管理系统：MemoryOs
+
+在LoCoMo上，其在F1和BLEU-1分数上分别实现了平均 49.11%和46.18%的提升
+
+它通过分层的方式来管理记忆，分为短期、中期以及长期记忆，使AI能更高效的处理信息","https://x.com/aigclink/status/1932306819541774785","AI & Machine Learning"
+"AIGCLINK","AIGCLINK","2025-06-09T01:46:38.000Z","最新出的一款轻量级基于LLM的文档解析模型：MonkeyOCR，性能好速度快
+
+其3B在英文文档解析任务上平均性能超过了Gemini 2.5 Pro和Qwen2.5-VL-72B
+
+对多页文档解析，它的处理速度达到每秒0.84页，超过了MinerU的0.65页/秒和Qwen2.5-VL-7B的0.12页/秒","https://x.com/aigclink/status/1931890652373237952","AI & Machine Learning"
+"Bear Liu","Bear Liu","2025-06-07T03:04:16.000Z","厉害！","https://x.com/bearbig/status/1931185412158128235",""
+"向阳乔木","向阳乔木","2025-06-06T23:25:50.000Z","实在简单易用，忍不住经常安利。
+
+自己 Vibe coding 的日用 Chrome插件之一：Easy Copy
+
+单击：复制标题和URL
+双击：复制网页为Markdown
+三击或右键：打开高级复制，如一次性复制所有Tab标题和URL等。
+
+安装地址和Github见评论区","https://x.com/vista8/status/1931130439558898118","Programming & Development|Open Source Projects"
+"AIGCLINK","AIGCLINK","2025-05-29T12:06:09.000Z","刚出的一款AI运维系统：OpenDeRisk，它可以自动发现解决系统运行中的问题，可与真人协作
+
+采用SRE-Agent、Code-Agent、ReportAgent、Vis-Agent、Data-Agent多智能体协同，可以通过分析日志、Trace、代码进行问题根因的快速定位
+
+且定位诊断过程与证据链全部可视化，辅助快速判断定位的准确性","https://x.com/aigclink/status/1928060290937278589",""
+"AI探路者Tim","AI探路者Tim","2025-05-27T01:26:17.000Z","108个世界顶级认知","https://x.com/AIExplorerTim/status/1927174486857519267",""
+"徐冲浪","徐冲浪","2025-05-27T10:50:38.000Z","altman这个是对的，运气也是遵循凯利公式的。
+
+你尝试越多，失败越多，改良越多，最终会抓住一个超高额回报比的机会（前面的尝试都是为了提高执行、认知和决策能力），如果那时候因为认知问题而错过就太可惜了。","https://x.com/cyrilxuq/status/1927316510738960788",""
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2025-05-27T04:14:38.000Z","我最近感觉最能代表接下来一年时间的主流AI产品方向的三个产品：Lovart、Youware、Dia
+
+同样这三个产品的创始人对于 AI 应用下一波爆发的的主要方向 Agents 产品的思考也都足够深刻
+
+如果你也在做产品，强烈推荐看一下这三篇内容
+
+极客公园对Lovart 创始人陈冕的访谈
+晚点对 Youware","https://x.com/op7418/status/1927216852100333924",""
+"MapleShaw","MapleShaw","2025-05-26T12:59:36.000Z","腾讯混元这个实时生图有点东西啊！有点好奇其技术原理（视频记得看到最后，有惊喜）
+
+不用等AI几分钟憋一张图，而是真正做到了“所念即所得”！ 几乎在你打字的同时，高清大片级图像瞬间生成，效果炸裂！
+
+链接见评论","https://x.com/msjiaozhu/status/1926986578745782352",""
+"M.","M.","2025-05-24T07:44:08.000Z","激活谷歌云的VPS，
+
+用成永久免费主机！
+
+看过很多大佬的教程，别被反薅了！","https://x.com/wlzh/status/1926182411529834753","Online Courses & Resources"
+"Geek","Geek","2025-05-24T03:47:16.000Z","适用于 MacOS 15 的开源动态壁纸程序
+https://github.com/thusvill/LiveWallpaperMacOS…","https://x.com/geekbb/status/1926122802081358256","Programming & Development|Open Source Projects"
+"Gorden Sun","Gorden Sun","2025-05-23T16:18:42.000Z","谷歌新发布的Gemini 2.5 Flash Exp Audio模型，是原生多模态模型，支持文本、图片、语音输入，支持文本、语音输出。
+输出的语音支持各种语气和声音，也能唱歌和RAP，虽然中文有时会有发音错误，但整体也非常不错了，ASMR的少女声音，让人感觉又恋爱了。
+下方视频第一段：少女ASMR","https://x.com/Gorden_Sun/status/1925949517993492649","AI & Machine Learning"
+"AIGCLINK","AIGCLINK","2025-05-18T07:14:16.000Z","酷，新出的一款集成了浏览器操作、MCP、自动工具调用、任务规划、深度研究等多种能力的智能体框架：minion-agent
+
+它的能力在于比如说，8分钟自动收集了35篇文章，生成6页的详细分析报告；自动访问网站提取定价信息，生成结构化的价格比较表，辅助市场调研等等","https://x.com/aigclink/status/1924000570412761317",""
+"karminski-牙医","karminski-牙医","2025-05-18T00:59:05.000Z","想要一个安全MCP沙箱环境吗？不用自己搭建，来看这个项目——llmbasedos
+
+llmbasedos 使用 Arch Linux 裁剪构成，然后内部将 Arch 的各种功能（文件系统，邮件，同步，代理等）包装成MCP服务。连接后即可调用。","https://x.com/karminski3/status/1923906151047102600","AI & Machine Learning"
+"Fox@MkSaaS.com","Fox@MkSaaS.com","2025-05-17T13:14:11.000Z","awesome-n8n-templates
+
+awesome系列之n8n模板，自动化流程搞起来！","https://x.com/indie_maker_fox/status/1923728758726590967",""
+"GitHubDaily","GitHubDaily","2025-05-17T10:00:42.000Z","MCP Server Chart 这款 MCP 服务器颇为实用，让我们的 AI助手拥有专业级数据可视化能力。
+
+通过 MCP 实现了在 AI 对话中， 就能直接生成柱状图、折线图、饼图等 15+ 种高质量图表，使用的是 AntV 可视化图表生成框架。
+
+GitHub：http://github.com/antvis/mcp-server-chart…
+
+可通过 Claude、Cursor、Cherry Studio 等 MCP","https://x.com/GitHub_Daily/status/1923680066862710887","AI & Machine Learning|Programming & Development|Open Source Projects"
+"karminski-牙医","karminski-牙医","2025-05-17T01:27:11.000Z","MiniMax 新发布的TTS (文本转语音) 大模型 Speech-02-HD 在 TTS-Arena-V2 霸榜了，我给大家录了个 demo，使用回春丹的《鲜花》的歌词，来听听生成得怎么样！
+
+第一个音色是 Trustworth_Man，听着一股京片子味儿哈哈哈哈，尤其是鲜花读成了鲜花儿。的确是我听过的最强 AI 京片子
+
+第二个音色是","https://x.com/karminski3/status/1923550835268780333","Tutorials & Learning"
+"汗青 HQ","汗青 HQ","2025-05-17T07:24:47.000Z","Midjourney v7里--exp这个参数是很有趣的，讨论好像不是很多，它能明显增加细节质量。这在驱动动画的时候，多复杂细节主体的帮助是很大的。","https://x.com/hq4ai/status/1923640825688592449","AI & Machine Learning"
+"向阳乔木","向阳乔木","2025-05-17T01:14:51.000Z","AI产品蝗虫群，群友Ronin分享了一个Cursor + Obsidian的有趣用法。
+
+让AI生成Obsidian双链笔记，快速制作Wiki文档。
+
+1. Cursor打开Obsidian仓库文件夹
+2. 创建或选择已有文件，输入提示词：“把重要关键词生成双链笔记文件”
+3. Cursor 会自动识别提取关键词，确定后，就会生成一个个子Markdown文件。","https://x.com/vista8/status/1923547729063776686",""
+"小互","小互","2025-05-16T05:22:59.000Z","你原来请求 OpenAI 的接口，现在只要把 URL 换成 Supermemory 的地址，它会中转你的请求给 LLM（大语言模型），对你的业务代码没有入侵式修改。
+
+Supermemory 支持所有兼容 OpenAI API 的模型和服务
+
+详细介绍：","https://x.com/imxiaohu/status/1923247789879767274","AI & Machine Learning|Programming & Development"
+"向阳乔木","向阳乔木","2025-05-16T17:19:41.000Z","【特大好消息！】找到了比Tweet Hunter更好用的X插件！且常用功能免费~
+
+著名X插件tweet hunter最近不能用，连搜自己帖子都不行，后来才知道彻底收费了。
+
+找了个免费平替，没想到设计又好看又好用。
+
+1. 定时发布。还支持AI写作？！（估计有免费次数）
+2. 搜索查找自己发过的内容。（这功能最重要）","https://x.com/vista8/status/1923428149536358723",""
+"GitHubDaily","GitHubDaily","2025-05-08T11:30:00.000Z","一款强大的文件转换开源工具：VERT。
+
+无论是图像、音频还是文档，所有常见的格式，均可在浏览器中直接进行互相转换，而且没有文件大小限制。
+
+GitHub：http://github.com/VERT-sh/vert
+
+除此之外，还可以批量处理，界面简洁直接拖放即可一键点击转换，转换速度很快。","https://x.com/GitHub_Daily/status/1920441049702674832","Programming & Development|Open Source Projects"
+"Cell 细胞","Cell 细胞","2025-05-08T07:31:01.000Z","Wow! 字节终于把扣子的工作流编排引擎开源了！
+
+FlowGram 是一套基于节点编辑的流程搭建引擎，帮助开发者快速创建固定布局或自由连线布局模式的流程，并提供一套交互的最佳实践, 很适合有明确输入和输出的可视化工作流。
+
+详情","https://x.com/cellinlab/status/1920380903764996345","Open Source Projects"
+"MapleShaw","MapleShaw","2025-05-08T13:19:12.000Z","Imagine Explainers 这个工具有点东西！
+
+ 直接给 AI 丢个主题、传个PDF，甚至在 X 上 @ 它一下 (@createexplainer)，AI 就能自动给你生成一个条理清晰的动画解说视频！
+
+目前试了下，联网跟搜图会导致生成失败，动画效果还不够酷炫，但不影响他的牛逼理念
+
+链接见评论","https://x.com/msjiaozhu/status/1920468529482232197",""
+"黄赟","黄赟","2025-05-07T16:10:51.000Z","如何利用八爪鱼，一行代码不写，就能快速爬取小红书的爆款笔记？这个视频 1分钟教会你","https://x.com/huangyun_122/status/1920149340104089658",""
+"Longyi","Longyi","2025-05-07T13:33:37.000Z","用 Seede 做 PPT ing
+Gemini 2.5 慢是慢了点，但是等待是值得的","https://x.com/hilongjw/status/1920109767227564126","AI & Machine Learning"
+"卡尔的AI沃茨","卡尔的AI沃茨","2025-05-08T01:22:55.000Z","Manus不需要邀请码了！教育邮箱的含金量还在升，错过gemini、淘到cursor后，这次必拿下
+
+首先进入manus. im/edu
+1. 点击认证
+2. 输入学校名字，没找到就选第一个
+3. 跳转后也不需要上传验证报告，收验证码，认证过程五分钟都不用","https://x.com/aiwarts/status/1920288269700641130","AI & Machine Learning"
+"小互","小互","2025-05-07T09:18:58.000Z","HeyGen 发布 Avatar IV 数字人模型
+
+只需一张照片、一段脚本和自己的语音，即可生成一个非常逼真数字人 
+
+- 新模型基于“扩散式音频驱动表情引擎”，能根据语音的节奏、语调、情绪合成真实的面部表情和动作。
+
+- 支持侧脸图像与角度变化，带来更具电影感的画面。
+
+- 支持唱歌同步（节奏匹配）
+
+-","https://x.com/imxiaohu/status/1920045682599370905",""
+"小互","小互","2024-09-16T02:26:27.000Z","StoryTribe ：一个免费的在线故事板制作工具 
+
+无需绘画技能轻松制作故事板
+
+非常容易上手，内置大量可用的图形资产、插画、场景道具和角色组合，支持多种文化、种族和体型。
+
+可以通过轻松的拖动、简单操作即可创作出各种各样的故事版。","https://x.com/imxiaohu/status/1835505497497354260",""
+"小互","小互","2025-04-24T14:37:15.000Z","这个项目有点意思
+
+AI能观看视频并进行实时视频理解
+
+同时还能进行实时的语音解说
+
+牛P支持是它能“边看边说”能做到每帧延迟不到0.5秒，非常适合直播、AR眼镜等场景。
+
+就像你边看比赛，边嘴里不断地“碎碎念”场上发生的事情
+
+7B参数（算小的了），效果已经比不少72B等大模型还要好","https://x.com/imxiaohu/status/1915414740710703327",""
+"雪柔","雪柔","2025-04-24T10:13:00.000Z","轉：天使投资人，这样评论中国股市 陈晶，蓝象资本副总裁","https://x.com/xu96175836/status/1915348239353864235",""
+"AIGCLINK","AIGCLINK","2025-04-24T08:59:06.000Z","太酷了，阿里通义实验室给出了一套完整的可实时交互的数字人系统！
+
+先是一款单图秒级3D数字人生成模型：LAM，支持实时动画和交互功能
+支持跨平台、低延迟、实时渲染
+
+另外还开源了两个配套工具，形成了一个完整的可实时交互的数字人系统","https://x.com/aigclink/status/1915329640492917122","Open Source Projects"
+"Ivanvolt","Ivanvolt","2025-04-23T14:01:42.000Z","今天从朋友那里听说腾讯云在搞活动
+
+境外服务器，2核2G，99/年，搞了一台，部署了心心念念很久的Plausible
+
+界面直观清晰，数据一目了然，很赞","https://x.com/ivanvolt815/status/1915043407925575824",""
+"orange.ai","orange.ai","2025-04-23T23:19:14.000Z","终于有公司在解决 MCP 配置难的问题了。
+纳米AI出了个 MCP 万能工具箱，把100多个MCP 都配置好了，直接就能调用。
+甚至把常用的18个的key都内置了，连去各个网站找key都省了...
+不管高德地图还是MiniMax生图、生音、生视频，想要什么就直接调用","https://x.com/oran_ge/status/1915183713299943559",""
+"GitHubDaily","GitHubDaily","2025-04-23T10:00:01.000Z","一款超逼真的文本转语音生成模型：Dia-1.6B，号称超越 ElevenLabs 和 Sesame。
+
+仅仅只有 1.6B 参数，能直接从文本生成高度逼真的对话，还支持控制情感和语调，甚至可以生成笑声、咳嗽等非语言声音。
+
+GitHub：http://github.com/nari-labs/dia
+模型下载：http://huggingface.co/nari-labs/Dia-1.6B…
+
+主要特性：
+
+- 通过 [S1] 和","https://x.com/GitHub_Daily/status/1914982583055925562","AI & Machine Learning|Programming & Development|Open Source Projects"
+"NanYi","NanYi","2025-04-22T11:18:11.000Z","秘塔搜索这个「今天学点啥」做的真不错，输入你想学的内容，就会搜集相关电子书，然后选择要学习的章节，就会自动生成ppt以及视频，会有AI老师一边演示ppt一边讲解这章的内容。在生成前有很多选项可以来控制课程的风格，比如对要学习知识的掌握程度、讲解风格、语音选择等。","https://x.com/iamnanyi/status/1914639866681557197","Online Courses & Resources"
+"小互","小互","2025-04-21T12:16:08.000Z","兄弟们 不得了
+
+微软开源了一个能将模型参数压缩到原来的1/20 的工具 
+
+使得在普通电脑CPU上跑100B参数模型
+
+推理速度接近人类阅读速度（5～7 tokens/sec）
+
+支持在 ARM 和 x86 CPU 上运行 1 位 LLMs 模型，实现 1.37 倍到 6.17 倍的加速，并大幅降低能耗
+
+ARM CPU：最高快 5 倍
+x86 CPU：最高快 6","https://x.com/imxiaohu/status/1914292064512295041","AI & Machine Learning|Open Source Projects"
+"AIGCLINK","AIGCLINK","2025-04-11T23:32:05.000Z","腾讯全面支持MCP：发布MCP Marketplace、MCP托管、agent构建、发布到小程序/公众号为一体的AI套件平台，打通三个生态：mcp生态、agent生态、小程序/公众号生态，为mcp和agent创业者商业化提供了很好的通道。","https://x.com/aigclink/status/1910838293937491978","Business & Career"
+"GitHubDaily","GitHubDaily","2025-04-11T11:30:01.000Z","每次开会时，我们经常需要一边讨论，一边记录重点，但往往会有所错漏。
+
+分享一款开源免费的 AI 会议助手：Meetily，可完全本地离线使用。
+
+它能实时捕获会议音频、进行转录并生成摘要，无需服务器所有处理在本地完成，确保数据隐私安全。
+
+GitHub：http://github.com/Zackriya-Solutions/meeting-minutes…
+
+主要功能：
+
+-","https://x.com/GitHub_Daily/status/1910656578266464736","Programming & Development|Open Source Projects|Development Tools"
+"ginobefun","ginobefun","2025-04-10T14:23:15.000Z","《RAG 技术演进的四大核心命题》
+
+分享一篇阿里关于 RAG 的干货，他们用 RAG 优化客服和内部助手，主要是为了解决大模型瞎说（幻觉）和知识老旧的问题。
+
+文章总结了他们搞 RAG 碰到的四大核心挑战和对应的解法，这些问题比较有共性：
+
+挑战一：数据质量与关系挖掘","https://x.com/hongming731/status/1910337789130052083",""
+"katon","katon","2025-04-09T11:53:19.000Z","看到总有人用 AI 写管理后台，真没必要 
+太多成熟的开源项目了，直接抄作业就OK！
+
+这个网站汇集了大量 Vue 后台管理系统。
+→ 功能完善
+→ 前后端集成
+→ 按后端筛选","https://x.com/hellokaton/status/1909937668882104830","Programming & Development|Open Source Projects"
+"Justin3go","Justin3go","2025-04-08T00:44:41.000Z","#每日推荐 当浏览器遇到MCP，Browser MCP —— 使用Cursor、Claude、VS Code实现浏览器自动化...
+
+浏览器几乎可以做任何事情，加上MCP这个AI的接口，那AI就可以帮助你完成任何事情了，10x工程师不在话下！
+https://browsermcp.io","https://x.com/Justin1024go/status/1909407013085626827","AI & Machine Learning"
+"Joe","Joe","2025-04-06T11:07:50.000Z","现在用cursor+mcp来管理远程服务器简直太爽了啊，选Gemini 2.5pro模型，直接用一句自然语言，就可以搞定原先半天才能搞定的事，再加上GitHub的这个mcp，https://github.com/github/github-mcp-server… ，现在在服务器上架什么程序，就是两句话的事。","https://x.com/LuckyJoe198x/status/1908839058371235925","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Dolores","Dolores","2025-04-04T14:36:19.000Z","juchats太牛逼了！今儿C大教了我一招，让我怎么用claude3.7生成“卡片生成器”，prompt只有一句：模仿这张图，生成一张在线卡片，要求卡片上的内容通过 JSON 的方式独立出来，并且可在线 Setting 修改，并且，可一键保存 PNG","https://x.com/GlocalTerapy/status/1908166749469716514","AI & Machine Learning"
+"GitHubDaily","GitHubDaily","2025-04-02T13:00:03.000Z","对于短视频自媒体人来说，这款开源免费工具价值上百元。
+
+social-auto-upload：实现一键上传，自动化发布短视频到各个主流平台。
+
+GitHub：http://github.com/dreammis/social-auto-upload…
+
+同时还支持多账号定时执行各自的任务，助力我们矩阵化运营。
+
+目前已支持抖音、B 站、视频号、TikTok、小红书等平台。","https://x.com/GitHub_Daily/status/1907417747098620009","Programming & Development|Open Source Projects"
+"安之Zeno","安之Zeno","2024-11-13T16:54:01.000Z","我花了3个小时，从头到尾让 AI 自己开发了一款以地理位置为基础的旅行日记的 APP。
+1. 设计稿从 Dribbble 找一个符合自己要求的
+2. 使用 Cursor 还原设计稿和产品功能
+3. 不懂或者 Cursor 解决不了的，使用 Perplexity 搜索示例代码，再给 Cursor 改造
+4. 不断加入自己想要的样式、效果和功能
+1/3","https://x.com/WAnzhi0810/status/1856742324707234077","General Tech"
+"平壤崔纽毕","平壤崔纽毕","2024-11-07T10:29:13.000Z","勾践如果做奶粉，它就是放三聚氰胺的人。卧薪尝胆这种缺德事就不要宣扬了，古往今来，这块土地上的名人经不起推敲的没几个。
+
+————易先生","https://x.com/Pyongyang_cui/status/1854471161406746841",""
+"雲風Cloudwind","雲風Cloudwind","2024-11-02T10:56:54.000Z","免费下载《众妙之门：走进量子信息宇宙》https://1lib.sk/book/29914933/c164a5…","https://x.com/YunFeng_cc/status/1852666185466392700",""
+"AIGCLINK","AIGCLINK","2024-10-28T08:30:34.000Z","一款轻量级、能在移动设备上实时运行的数字人模型：Ultralight-Digital-Human
+
+需要准备一段3到5分钟的视频，视频中的人物需要全程露脸，声音清晰无噪音
+
+项目提供了一个康辉老师的口播示例，整体看起来流畅自然，没有明显的卡顿
+
+github：https://github.com/anliyuan/Ultralight-Digital-Human…
+
+#数字人","https://x.com/aigclink/status/1850817422577778895","Programming & Development|Open Source Projects|General Tech"
+"黄赟","黄赟","2024-10-24T16:59:10.000Z","哈哈，这个独立开发者，也是牛逼。又做产品，又做 X 机器人，还拍视频
+
+一个简单的展示 stripe 收入的插件，没有任何营销，只有一个 twitter 机器人，做到 10000 名注册用户，每月 1-4K 美刀收入
+
+视频中讲到了整套技术栈：next.js, Vercel, MongoDB, Tailwind & Daisy UI
+
+VideoLingo 翻译，LLM API:","https://x.com/huangyun_122/status/1849495863837499471","AI & Machine Learning|Programming & Development|Web Development"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2024-10-22T16:50:02.000Z","卧槽，今晚这是怎么了。
+
+Genmo 开源 Mochi 1 DiT 视频生成模型。
+
+演示视频非常屌，开源视频生成生态要起飞了家人们。
+
+最重要的是可商用！","https://x.com/op7418/status/1848768787614765140","Open Source Projects"
+"Nico投资有道","Nico投资有道","2024-10-21T11:48:19.000Z","一张图搞明白关于支付宝投资美股指数基金的常见问题","https://x.com/tychozzz/status/1848330471266267309",""
+"chaosflutter","chaosflutter","2024-10-19T01:11:21.000Z","https://zhengchao.dev/post/writing/effective-writting-skills… 
+写作能力非常重要，很多工作都非常依赖写作能力，比如各类自媒体。写作能力的提升没有捷径，需要多读多写，但遵守一些原则可能也会有立竿见影的改善。
+
+财新总编王烁很早之前译介过经济学人杂志的写作指南，很有用。我19年的时候整理过摘记发到了博客，推荐给需要的同学。","https://x.com/chaosflutt28952/status/1847445398388179119","Online Courses & Resources"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2024-07-23T16:17:27.000Z","可灵也正式结束了完全免费生成体验，开启了付费计划。
+
+现在每天给66点免费点数，大概可以生成六个视频。
+
+限时一周全线五折，感觉1500这个还行。
+
+起码比Runway良心多了，Runway 一个月105块钱只能生成十个视频。","https://x.com/op7418/status/1815783292324774130",""
+"Lens on Asia","Lens on Asia","2024-07-23T15:12:23.000Z","中国人民大学的人大文学院原党委书记王贵元性骚扰案件的真相：两年前女博士生就举报他了，完全相同的证据，当时告不倒。现在，王贵元从行政实权岗位退下来，才一天举报成功。","https://x.com/lenscn/status/1815766919246754286",""
+"初码","初码","2024-07-21T14:30:23.000Z","大杂烩做的最好的，应该是这个：chatgpt-web-midjourney-proxy ，地址：
+https://github.com/Dooy/chatgpt-web-midjourney-proxy…","https://x.com/chumacn/status/1815031573898821787","AI & Machine Learning|Programming & Development|Open Source Projects"
+"悉尼閑人","悉尼閑人","2024-07-15T06:21:43.000Z","财新网：据统计中国仅上一个季度发生了37万起刑事案件，也就平均每天发生4100起刑事案件，近24年来，刑事案件数量翻了三倍。
+这就是他们宣称的全世界最安全的国家？","https://x.com/Jerry00107966/status/1812734268092875114",""
+"游戏人间","游戏人间","2024-07-06T01:56:09.000Z","老实人劳动仲裁 vs 老油条劳动仲裁","https://x.com/Cryptoeth10w/status/1809405947129004089",""
+"李老师不是你老师","李老师不是你老师","2024-07-04T12:41:00.000Z","《2014-2024，仅仅10年》 大象公社
+
+十年前的夏天，年轻人不愿当公务员，国考人数锐减36万，热帖称“机关钱少活多”。
+
+那年全国毕业生700余万，就业率超九成，复旦学生租游艇办毕业舞会，女孩们花两千元买晚礼服，夜游江海。","https://x.com/whyyoutouzhele/status/1808843453427532133",""
+"李老师不是你老师","李老师不是你老师","2024-07-02T09:57:49.000Z","7月2日(发布）网传视频显示，比亚迪旗下品牌腾势销售在用户试驾车辆时，开启了智驾功能，随后称用户双手可以不用扶方向盘，也不用踩刹车，前方有障碍时车辆会自己刹停。最终，在前方有车辆的情况下，智驾并没有识别和自动刹停，导致试驾车与前方车辆追尾。针对此事，比亚迪方面目前暂未置评。","https://x.com/whyyoutouzhele/status/1808077608829309017",""
+"徐思远 | God wills it","徐思远 | God wills it","2024-07-01T04:20:11.000Z","中国人从小脑子里就塞满了“凡事都有两面性”这种大便思维工具。","https://x.com/Zealots2022/status/1807630256150290677",""
+"orange.ai","orange.ai","2024-05-04T14:18:00.000Z","测试了一下新版的 Elmo 插件，在总结 YouTube 视频方面，效果已经远远超过 kimi 的第三方插件了。","https://x.com/oran_ge/status/1786762203556983277",""
+"东北御厨","东北御厨","2024-05-04T01:30:24.000Z","低级小傻逼：
+
+“怎么办？向华为问界道歉呗”
+“人家死了三个人的，都需要为了维护民族品牌向华为道歉呢”
+“这世界可以没有你们一家，但是不能没有华为”
+“你的良心到哪里去了”
+“怎么别人的问界都没有出问题？”
+
+高级大坏逼：","https://x.com/DongBeiYuZaiLXF/status/1786569029362266200",""
+"orange.ai","orange.ai","2024-05-02T23:07:19.000Z","秘塔搜索这个产品太有趣了。
+产品好，技术好，增长好。
+前几天跟人讨论的时候
+觉得这个产品唯一的问题是没有商业闭环
+昨天去看，已经在做了。
+准备写一篇会员通讯了。","https://x.com/oran_ge/status/1786170634168594933",""
+"黄赟","黄赟","2024-04-29T15:32:16.000Z","卧槽 !! 离个大普。。说是“量子性”获取系统性知识，一点不为过, 只需一个回车,几本书铺开了给你看
+
+我甚至开始怀疑，这些 SQL , Oracle, Python, Learn English 已经被 AI 完全存储下来了, 压根就不走 GPU
+
+出版社没活路了呀","https://x.com/huangyun_122/status/1784968953988567221","Programming & Development|Tutorials & Learning"
+"orange.ai","orange.ai","2024-04-28T00:38:57.000Z","LobeChat 应该是目前各方面综合能力体验第一网页壳。
+完美支持 Ollama，也支持各种 API。
+玩起来。","https://x.com/oran_ge/status/1784381756604633191","Programming & Development"
+"orange.ai","orange.ai","2024-04-28T11:29:51.000Z",".@perplexity_ai 作为搜索引擎，加这个会让用户缺乏安全感。","https://x.com/oran_ge/status/1784545560995021225",""
+"Geek","Geek","2024-04-20T11:35:23.000Z","免费登录 GPT3.5 转 API，一直使用 aurora-develop/aurora 项目，只要是 IP 支持的，无往不利。但偏偏我有台 VPS，明明 IP 是支持的，尝试了几个项目都未能成功。今天发现了 free-gpt3.5-2api 项目，终于又上车了。推荐给大家，作为一个备选方案。https://github.com/aurorax-neo/free-gpt3.5-2api…","https://x.com/geekbb/status/1781647848322515303","AI & Machine Learning|Programming & Development|Open Source Projects"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2024-04-18T09:02:37.000Z","简单体验了一下Flowith，太强了，很开心有人能对 AI 原生产品的 UI 和交互有如此深入的思考。
+
+整个产品在生成式 UI 的探索上比现在的所有产品都要靠前。
+
+而且很好的结合了无线画布和思维导图的优势，巧妙的用卡片来承接对应不同数据格式的展示，卡片样式的适配也非常多。","https://x.com/op7418/status/1780884631166050715",""
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2024-04-18T12:42:17.000Z","卧槽，发现一个巨牛批的 AI 视频剪辑工具，这才是完全以 AI 功能构建的视频剪辑产品。
+
+Captions 这个产品可以自动识别超长视频的有价值判断并且自动剪辑成多条适合传播的短视频。
+
+生成的短视频可以选择对应的字幕模板，并且支持AI 自动在对应的视频片段添加音效、贴纸等增加氛围的内容。","https://x.com/op7418/status/1780939908506632646",""
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2024-03-18T12:58:31.000Z","我去 Creatie 这个 AI UI 设计工具有点强啊，做的相当完整，基本上可以当做一个加上了 AI 功能的 FIgma。
+
+而且全部都是免费的，AI 能力也很强，选择区域输入需求直接就会展示对应备选的组件，你可以自己拼装和修改，还能使用自己的设计系统。
+
+这玩意看着有点眼熟，不会是国内哪个平台的出海作品吧。","https://x.com/op7418/status/1769709969828352359","Design & UX"
+"乌鸦鸽鸽","乌鸦鸽鸽","2024-03-10T12:53:51.000Z","George W. Breslauer 荣休之后，把自己一辈子研究共产主义政权的心得汇聚成了这本小书：
+
+The Rise and Demise of World Communism. Oxford University Press, 2021
+
+短短三百页，清晰锐利地解释了共产政权诞生 巩固 扩散 分裂 灭亡 残存整个过程和核心机制。
+
+这才是真学问，真教授。","https://x.com/wuyagege/status/1766809694491021425",""
+"Geek","Geek","2024-03-10T11:16:47.000Z","其实有 ChatGPT Plus 的话，可以搭建ChatGPT Web Share，将一个 ChatGPT Plus 账号共享给多人使用的共享方案。
+ChatGPT Web Share https://cws-docs.pages.dev
+然后再分享一个ChatGPT Plus/Team 免费车队，输入密码即可使用，自带隔离，备急用够了。
+https://share.freegpts.org/list","https://x.com/geekbb/status/1766785265321103379","AI & Machine Learning|General Tech"
+"Geek","Geek","2024-03-10T06:13:36.000Z","搭建一个 One API (OpenAI 接口管理 & 分发系统) ，将网上一些OpenAI API 转售商赠送的 $5 账户加入渠道，再创建一个令牌给自己用，这相当于转换成(固定)自己域名接口和 API，未来仅维护渠道即可。若有API","https://x.com/geekbb/status/1766708969438122367","AI & Machine Learning|Programming & Development"
+"知识分享官","知识分享官","2024-03-06T14:26:06.000Z","别花冤枉钱给国内黑教培了！微软免费为初学者提供的AI课程！已托管在GitHub上。讲的很细很专业，还用更多专业免费课程都在里面。
+索引文档：https://microsoft.github.io/generative-ai-for-beginners/#/translations/cn/…
+GitHub：https://github.com/microsoft/generative-ai-for-beginners?tab=readme-ov-file…
+
+其他课程：
+机器学习入门系列：
+https://github.com/microsoft/ML-For-Beginners?WT.mc_id=academic-105485-koreyst…
+
+数据科学入门系列：","https://x.com/knowledgefxg/status/1765383357523689868","AI & Machine Learning|Programming & Development|Open Source Projects"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2024-03-04T17:07:20.000Z","开通了Claude Pro尝试了Claude 3 Opus，我拿他主要做了三个测试，确实很强。#claude3
+
+首先用宝玉的翻译提示词尝试了一下复杂英文内容的翻译，Claude 比GPT-4做的好，他会主动对没有排版的内容进行分段和排版时其更加的易读。
+之前GPT-4从来没有主动进行过这种操作。翻译结果也比GPT-4更加顺畅。","https://x.com/op7418/status/1764699158706033061","AI & Machine Learning"
+"Luo说不啰嗦","Luo说不啰嗦","2024-03-04T23:57:11.000Z","新玩具来了！
+
+号称 3 年超百万用户的“Internet OS” Puter 宣布开源，它是一个基于浏览器的桌面环境，功能丰富，设计上仿制了 Windows，同时还集成了许多实用的应用程序比如 网盘，IDE 环境，画板，小游戏等。
+
+有趣的是，Puter 并没有使用任何流行的前端框架（比如 React, Angular,","https://x.com/LuoSays/status/1764802298335940684","Programming & Development|Open Source Projects|General Tech"
+"Geek","Geek","2024-03-04T02:00:06.000Z","设计精美、布局清晰、用户体验极佳的开发人员速查表
+https://wangchujiang.com/reference/","https://x.com/geekbb/status/1764470846201204874","Tutorials & Learning"
+"MATT GRAY","MATT GRAY","2024-01-06T13:18:25.000Z","A 21-year-old follower just DMed me asking how to start his first business.
+
+Here's the foolproof, step-by-step blueprint I've used for all my companies: 
+
+(that makes me $806,730 per month)","https://x.com/matt_gray_/status/1743623052707889239","Open Source Projects|Business & Career"
+"Geek","Geek","2024-01-17T06:27:23.000Z","分享一个百度网盘不限速下载方法：
+下载 Motrix https://motrix.app 并打开
+使用 https://94speed.com 解析分享链接
+点击解析后的文件→发送 Motrix
+ 搞定
+亲测有效，低调使用。","https://x.com/geekbb/status/1747505878218207347","General Tech"
+"咖啡伴侣","咖啡伴侣","2024-01-16T14:33:40.000Z","BBC+CNN，1080P","https://x.com/MateCafe/status/1747265871209545967",""
+"Yangyi","Yangyi","2024-01-16T06:27:50.000Z","如果你做独立开发，没任何用户感知和判断力，建议多逛逛这个subreddit，https://reddit.com/r/SideProject/
+
+各种脑洞大开的项目，看看他们是怎么发现需求的，也看看他们是怎么失败的。每看到一个项目，就问自己四个事情：
+1、具体用户画像是什么样子？他们面临什么问题？","https://x.com/Yangyixxxx/status/1747143603514978693",""
+"Gorden Sun","Gorden Sun","2024-01-15T10:11:34.000Z","腾讯的PhotoMaker发布了源码和体验空间
+无需训练LoRA，保持人脸一致，生成多种风格的肖像。
+项目地址：https://photo-maker.github.io
+Github：https://github.com/TencentARC/PhotoMaker…
+写实风格的体验地址：https://huggingface.co/spaces/TencentARC/PhotoMaker…
+其他风格的体验地址：https://huggingface.co/spaces/TencentARC/PhotoMaker-Style…","https://x.com/Gorden_Sun/status/1746837520565010555","AI & Machine Learning|Programming & Development|Web Development"
+"黄赟","黄赟","2024-01-15T15:35:04.000Z","卧槽 !! 太特么强了，五体投地
+
+基于 bert-VITS2 的中文版 text-to-speech, 演化的居然如此逼真。女尤开口的瞬间，我酥了
+
+代码是开源的：
+
+https://github.com/see2023/Bert-VITS2-ext…
+
+原始地址：
+【爆杀原版？基于Bert-VITS2的原神+崩铁全角色文本转语音实现】 【精准空降到 03:04】 https://bilibili.com/video/BV1hp4y1K78E/?share_source=copy_web&vd_source=c275275ea7ce05599a8aeb55d24bc51c&t=184…","https://x.com/huangyun_122/status/1746918931527266774","Programming & Development|Open Source Projects|General Tech"
+"向阳乔木","向阳乔木","2024-01-14T15:00:20.000Z","推荐一个好友的“飞书博客”，每周更新。
+https://jiahejiaoyu.feishu.cn/docx/YHOHd1TLyom6KDxQY8Ac8m4hngf…
+
+他是国内SEO圈老人，写过好几本SEO相关的书，去年邀请参加过Fingerfly的直播，讲如何写书。
+
+他这些年一直在教育圈创业，公司规模最大时，员工有几百号人，
+
+性格开朗，热爱思考，既有实战，又有理论。","https://x.com/vista8/status/1746547804842152134",""
+"李老师不是你老师","李老师不是你老师","2024-01-14T09:46:48.000Z","1月14日，财新再次重磅发布一则关于新疆警方刑讯逼供的特稿。文中提到，家住新疆，年逾五旬的任亭亭，其丈夫是当地一名资深警察，后因公殉职。其独子孙任泽于2018年3月27日因涉嫌寻衅滋事被刑事拘留。","https://x.com/whyyoutouzhele/status/1746468902140358958",""
+"穆尼","穆尼","2024-01-14T13:16:29.000Z","分享一个0月租的新西兰手机卡（eSIM卡），我昨晚买了个，花了8块多rmb（有信用卡就能买），本来是用来收短信注册账号用的，因为不需要月租也就不需要养号成本，申请一个备用还是挺不错的。可惜自己手机没有eSIM功能。网友实测过，如果手机支持esim功能，激活了以后人在国内也是可以直接用来收短信注册","https://x.com/MooenyChu/status/1746521669676794357",""
+"Geek","Geek","2024-01-14T11:18:28.000Z","我发现，Windows 10&11 使用这个激活脚本的第一项“ HWID 数字激活”方式，后期就算格式化重装都不用再重新激活了，安装好后就是已激活状态。一条命令直接洗白机子，太牛了！","https://x.com/geekbb/status/1746491971550798033",""
+"宝玉","宝玉","2023-12-31T04:42:24.000Z","WebGPT 这个GPT可以访问网络并生成网页代码解决方案，例如视频中演示的生成一个游戏，并且可以反复修改完善
+
+Prompt和地址见评论","https://x.com/dotey/status/1741318864707653838","AI & Machine Learning|General Tech"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2023-12-29T19:14:33.000Z","卧槽，一直想要的东西终于来了，终于可以不用看着Comfyui那个小输入框调整提示词了。
+
+Prompt Composer这个插件可以用更有逻辑和有序的方式通过链接来调整提示词顺序和内容，同时通过滑块调整权重。
+
+这个插件有包括两类节点，第一类是输入提示词不断串联并且可以通过提示词滑块调整权重。","https://x.com/op7418/status/1740813574505898026",""
+"宝玉","宝玉","2023-12-27T22:58:47.000Z","作者写了一篇论文：Principled Instructions Are All You Need for Questioning LLaMA-1/2, GPT-3.5/4
+
+总结下来就是 26 条有效的提示词技巧，绝大部分都很熟悉了，不过温习一下也不错！
+
+1 - 与大型语言模型 (LLM) 交流无需使用礼貌用语，如“请”、“谢谢”等，直接表达需求即可。
+
+2 -","https://x.com/dotey/status/1740145227682193667","AI & Machine Learning"
+"Vincent Yang","Vincent Yang","2023-12-27T14:56:03.000Z","$150 永久的服务器，太炸裂了。","https://x.com/m1ssuo/status/1740023743362293877",""
+"花果山大圣","花果山大圣","2023-12-27T17:17:11.000Z","程序员副业指南, 在主业有余力的情况，我建议增加一个收入方式，这样万一哪天裁员到来了，也不至于手忙脚乱
+#大圣好物推荐","https://x.com/shengxj1/status/1740059262775153102","Online Courses & Resources"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2023-12-26T11:26:16.000Z","Openart 整的这个 Comfyui 基础流程合集不错啊，这个合集里面基本只有各个模块最基本的实现，而且尽量使用原始节点。
+
+非常适合学习和入门 Comfyui，把这些吃透了基本也就可以自己搭建工作流了。而且也可以大概看懂其他人的工作流，不怕瞎改了。
+
+合集地址：https://openart.ai/workflows/templates…","https://x.com/op7418/status/1739608562027143251","Productivity Tools"
+"Bitturing","Bitturing","2023-12-26T00:09:05.000Z","华人海外求职招聘站 
+
+移民找工作、远程工作
+
+https://runlala.com","https://x.com/Bitturing/status/1739438145354260907",""
+"Barret李靖","Barret李靖","2023-12-14T15:12:26.000Z","推荐一款在线少儿编程游戏，Code Combat，https://codecombat.cn，这款游戏的设计比较有趣，每一关都需要通过编程解决问题才可以通过。刚开始的关卡较为轻松，主要是帮助学习语法、方法、字符串、循环等基础知识，到了后面就开始拔高了，会要求开发一个网页或者实现一个小游戏。我准备让娃尝试下。","https://x.com/Barret_China/status/1735316827214147969",""
+"宝玉","宝玉","2023-12-14T21:52:24.000Z","免费薅 GPT-4 羊毛的机会来了！不花钱也能体验GPTs。
+
+据 @henuwangkai 说 Coze 是字节弄的可以免费试用GPT-4，并且可以创建自己的GPT机器人。
+
+我测试了一下确实可以，估计随着用户增多会增加使用限制。要体验趁早。
+
+https://coze.com","https://x.com/dotey/status/1735417480133095501","AI & Machine Learning"
+"XiaoPeng","XiaoPeng","2023-12-13T11:09:54.000Z","再来贡献一个产品创意。这个都不能算创意了，就是照抄https://marketplace.atlassian.com/apps/1221472/html-macro-for-confluence?hosting=cloud&tab=overview…。
+一个月估计四万美金 $40 x 1000。
+你要说这个没有技术含量，我还真信。本来Atlassian的Macro就是渲染一个iFrame，它啥也没做就是在里面再渲染一个iFrame。我现在每个月还给他付钱了。
+技术上太没意思，我懒得跟他卷。","https://x.com/PenngXiao/status/1734893402746192047","Web Development|Productivity Tools|General Tech"
+"XiaoPeng","XiaoPeng","2023-12-13T02:15:33.000Z","免费贡献一个Confluence产品创意。月收入上千美元应该问题不大。如果4步全部做完，可以做到更高的MRR。有人想做赶紧做哈，搞不好我就抽时间做了（不会）
+
+Dictionary - 术语表。
+每个公司都会有一大堆黑话，新人懵逼，老人慢慢的对这些术语表示什么也不一定有一致理解。","https://x.com/PenngXiao/status/1734758929220219148","Productivity Tools"
+"Viking","Viking","2023-12-12T01:33:48.000Z","今日开源库推荐 - Lobe Chat
+https://github.com/lobehub/lobe-chat…
+
+最近很多人推荐过，免费，开源的聊天机器人框架，UI 交互非常赞，还推出了很多非常有用的新特性，可以一键免费部署私人 ChatGPT/LLM 网页应用程序。如果你想做一款 AI 的聊天机器人，这个工具是绝配。
+
+特点：
+*  GPT","https://x.com/vikingmute/status/1734386032311967851","AI & Machine Learning|Programming & Development|Open Source Projects"
+"宝玉","宝玉","2023-12-12T05:18:15.000Z","#AI开源项目推荐：Vary
+
+一套视觉感知上限极高的通用多模态框架：Vary
+
+有多模态能力，并且可以做 OCR 和公式识别。
+
+底层是基于LLaVA 和 Qwen（通义千问）
+
+测试了一下，中英文 OCR 识别准确率相当高，公式识别也很不错，测试了一篇文章里的公式，只有一个地方把 g 认成了 σ ，其他都对了。","https://x.com/dotey/status/1734442517100187689","Open Source Projects"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2023-12-11T09:09:31.000Z","一个 ComfyUI 节点，可以将多张照片转换成连贯的视频，即使是毫不相关的图片也可以，也提供了示例的工作流。
+
+主要的参数就三个：
+Key frame position：提供的每个主关键帧之间要生成多少帧。
+Length of influence：应用 ControlNet 和 IPAdapter 的帧数。
+Strength of influence：控制的强度。","https://x.com/op7418/status/1734138331498422449",""
+"電腦玩物站長 Esor","電腦玩物站長 Esor","2023-12-10T06:17:44.000Z","我常常在大腦想問題卡關時，和 ChatGPT 對話來激發一些想法，而如果這個對話過程可以更加「視覺化」呢？
+
+只需一下點擊，一個想法、問題、知識主題就能轉化為清晰、引人入勝的視覺圖表，這就是 MyMap AI 可以提供的功能。
+
+無論是用在尋找靈感、整理複雜的資料，還是準備一場重要的簡報，在 MyMap AI","https://x.com/esorhjy/status/1733732713612628358","AI & Machine Learning"
+"ruanyf","ruanyf","2023-12-09T05:10:31.000Z","本周，美国两个 IT 巨头，各自发布了一个免费 AI 工具。
+
+- Imagine（图一）：Meta 公司的文生图工具，卖点是使用脸书和 IG 的11亿张图片进行训练。https://imagine.meta.com
+
+- NotebookLM（图二）：谷歌发布的 AI 笔记工具，自动生成上传文档的笔记，并可以对文档提问。https://notebooklm.google.com","https://x.com/ruanyf/status/1733353407581442397",""
+"Luo说不啰嗦","Luo说不啰嗦","2023-12-05T06:33:20.000Z","兄弟们，白嫖 Rewind AI 一年的机会来了！
+
+打开 https://rewind.ai/founder 即可携带优惠码进入结算页面，可以看到实收 $0。
+
+然后，再在 Settings 里点击 Manage，去 Stripe 取消当前的订阅，就不用担心后续的扣费了。
+
+不知道 Rewind 的同学可以先看看这篇文章：https://vue.mx/8y
+
+快上车！","https://x.com/LuoSays/status/1731924697254871190","Programming & Development"
+"Wang Shuyi","Wang Shuyi","2023-12-04T12:02:21.000Z","Setapp 里面的 Typingmind 终于可以支持 128k token 窗口的 GPT-4 Turbo 了。只要你订阅了 Setapp ，就不需要额外付费使用自己的 OpenAI API Key 了。欧耶  https://go.setapp.com/invite/shuyi","https://x.com/wshuyi/status/1731645108851003898","AI & Machine Learning|Programming & Development|Web Development"
+"lencx","lencx","2023-12-04T07:29:47.000Z","#Noi 2022.12.07 我开源了 ChatGPT 桌面应用（收获 43.7K Stars），最近一年我重新思考了很多东西，决定将技术栈从 Tauri 切换到 Electron，来解决之前很多隐藏大坑。
+https://github.com/lencx/ChatGPT
+
+最近没怎么写代码，今天用 VS Code 再次打开 Noi 时，有点恍惚。接下来我会继续开发，尽快发布 v0.1.0。","https://x.com/lencx_/status/1731576518978224565","AI & Machine Learning|Programming & Development|Open Source Projects"
+"德潤傳媒","德潤傳媒","2023-12-03T01:16:35.000Z","1951年电影《姊姊妹妹站起来》，看完揪心。
+视频虽然描写的是娼业妓院，但是在专制国干任何行业，如果没有民主，人权，工会，最终都是这幅地狱场景。华为，阿里巴巴的996，就是朝这种地狱迈进的第一步。","https://x.com/DXDWX999/status/1731120210806284679",""
+"Rainier","Rainier","2023-12-03T01:16:19.000Z","推荐一下Costco 创始人的几个访谈。这个人是非常低调，非常务实的一个人。
+https://youtube.com/watch?v=XnEHpT4cieE…
+
+Jim Sinegal","https://x.com/mtrainier2020/status/1731120143689011512",""
+"老多","老多","2023-12-03T13:50:48.000Z","1980年来自英国的诺兰姐妹家庭乐队演唱了歌曲《sexy music》，但在中国几乎没人听到过。","https://x.com/yuashwe/status/1731310014193865126",""
+"宝玉","宝玉","2023-12-03T00:31:16.000Z","来自腾讯人工智能实验室和悉尼大学的 #GPT4Video ，一种统一多模态模型，不仅可以输入视频，还可以输出生成的视频。
+
+其中最让我印象深刻的是图一图二用来演示安全对齐之前示例
+
+论文链接: https://arxiv.org/abs/2311.16511
+项目首页: https://gpt4video.github.io","https://x.com/dotey/status/1731108807449690306","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Geek","Geek","2023-12-02T07:35:08.000Z","好消息，新增一键搞定(闭源)。请低调点https://github.com/alsyundawy/Parallels/releases…","https://x.com/geekbb/status/1730853086439391616","Programming & Development|Open Source Projects|Tech News"
+"UNICORN","UNICORN","2023-12-01T06:33:09.000Z","8张简单的图，改变你对金钱和生活的看法
+
+有几张图智商超100才能看懂
+
+1.","https://x.com/UnicornBitcoin/status/1730475100385038481",""
+"SimbaLee","SimbaLee","2023-11-25T11:12:27.000Z","【妙用】黑五小鸡儿防吃灰大法——Getoutline！
+关键词：谷歌出品，记者专用，一键安装的。
+支持mac、Windows、Linux、安卓全平台
+仅支持SS协议，总之简单就完事儿了。
+上个RN的地址，不想走aff请无视：https://my.racknerd.com/aff.php?aff=9976…","https://x.com/lipeng0820/status/1728371060574413174",""
+"铁锤人","铁锤人","2023-11-23T16:03:59.000Z","inpaint-web 更新了
+
+1. 支持大图（4096px 8mb）inpaint秒出了（模型作者优化的）
+2. 修复图像出错后，可以撤回了
+3. 滑动对比，一键下载
+
+项目火了后，大家进来迭代地超级快，每天就乐呵合PR。
+
+所以你们下一步要啥？
+
+应用地址：https://inpaintweb.lxfater.com
+
+项目地址：https://github.com/lxfater/inpaint-web/…","https://x.com/lxfater/status/1727719653143953438","Programming & Development|Open Source Projects|General Tech"
+"Marcus huang","Marcus huang","2023-11-23T05:18:26.000Z","加拿大稀缺工种之魁省食品工人。","https://x.com/marcushkheroes/status/1727557193451618650",""
+"宝玉","宝玉","2023-11-23T20:39:25.000Z","推荐Slides：《ChatGLM: An Alternative to ChatGPT》清华唐杰老师写的，很多ChatGLM的干货
+
+建议有兴趣的同学保存一份
+
+完整链接：https://keg.cs.tsinghua.edu.cn/jietang/publications/iswc23-chatglm.pdf…","https://x.com/dotey/status/1727788966454218985","AI & Machine Learning"
+"orange.ai","orange.ai","2023-11-22T10:59:48.000Z","朋友负责的 AI 文本转语音项目，中文效果业界最佳，英文德文法文也不在话下。
+配音、听书、闲聊等场景，对比上一代技术都是质变。
+现在把 API 开放给每一个开发者，大家可以接起来了。
+https://mp.weixin.qq.com/s/cxkl9zJlisuD-KcSzfeCHA…","https://x.com/oran_ge/status/1727280714511757482","Programming & Development"
+"Geek","Geek","2023-11-22T08:52:41.000Z","我一般不冲二级域名，转给需要的 𝕏 友吧。
+注册地址 https://subreg.cz/en/register
+注册域名 https://subreg.cz/en/domain/order ( free . hr )","https://x.com/geekbb/status/1727248724488057238",""
+"Elon Musk","Elon Musk","2023-11-22T18:24:16.000Z","All design & engineering of the original @Tesla Roadster is now fully open source.
+
+Whatever we have, you now have.","https://x.com/elonmusk/status/1727392569238159491","Open Source Projects|Design & UX"
+"宝玉","宝玉","2023-11-22T21:23:18.000Z","这是一个至少价值 $1016 的实验，作者 Greg Kamradt 对 Claude 2.1 的 200k Token 上下文回忆能力进行了压力测试。一些关键结论：
+1. Prompt 中的开头和结尾是最关键的，尤其是结尾部分
+2. 上下文越少，准确性越高，超过 90K Token 的上下文长度，回忆能力会逐渐变差
+
+以下是作者的原文：
+
+Claude","https://x.com/dotey/status/1727437625194136060","AI & Machine Learning"
+"𝐃ora𝐃aemon","𝐃ora𝐃aemon","2023-11-17T13:25:54.000Z","DeepMind大模型登Science：1分钟预测10天天气数据，90%指标超越人类最强模型
+不用物理方程，只靠数据预测","https://x.com/DoraDaemon1/status/1725505544272920786",""
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2023-11-17T06:30:16.000Z","Google推出了一种在 StableDiffusion 图像生成中保证内容特征一致性的方式。
+这个其实是现在图像生成中一个非常重要的问题，故事可视化、游戏开发资产设计、广告等都需要在生成的时候具备角色或者内容的一致性。","https://x.com/op7418/status/1725400947520893021",""
+"小众软件","小众软件","2023-11-16T10:33:49.000Z","PotPlayer 直接播放网盘视频：连接 Alist，接入阿里云盘、百度/夸克网盘等 https://ift.tt/FpKo73U","https://x.com/appinn/status/1725099850931241218",""
+"Lior Alexander","Lior Alexander","2023-11-15T18:32:01.000Z","Satya just announced that Phi-2, Microsoft's new LLM, will be fully open source.
+
+- 2.7B size, phi-2 is much more robust than phi-1.5
+-50% better at mathematical reasoning
+- Reasoning capabilities are also greatly improved
+- Ideal for fine-tuning","https://x.com/LiorOnAI/status/1724857803104559414","AI & Machine Learning|Open Source Projects"
+"Journeyman","Journeyman","2023-11-15T09:23:50.000Z","这网站不错，可以看到很多创业点子，还有收入信息，收藏了","https://x.com/JourneymanChina/status/1724719848784281704",""
+"Jeffery Kaneda　金田達也","Jeffery Kaneda　金田達也","2023-11-15T13:56:25.000Z","这个开源项目太酷了，使用白板 + GPT-4V，每个人都是前端工程师：
+
+1. 在白板画出UI原型图
+2. 点击按钮生成网页html
+3. 继续在网页上输入自然语言的调整要求
+4. 可以持续修正生成的页面！
+
+能够持续编辑，是一个非常重要的能力，让AI生成变得实用！
+
+https://github.com/tldraw/draw-a-ui…","https://x.com/JefferyTatsuya/status/1724788445904838976","AI & Machine Learning|Programming & Development|Web Development"
+"Julian (Jiayuan) Zhang","Julian (Jiayuan) Zhang","2023-11-15T06:32:37.000Z","ChatGPT Plus 暂停订阅了。
+
+如果你使用 ChatGPT 的主要目的是在编程场景，欢迎来体验一下 http://devv.ai，免费、生成的速度更快、包含 reference，对中文支持友好。
+
+部分用户反馈效果已经和 GPT-4 差不多了（编程场景下）。","https://x.com/tisoga/status/1724676763064860923","AI & Machine Learning|Tutorials & Learning"
+"Nick St. Pierre","Nick St. Pierre","2023-11-14T14:58:38.000Z","Draw-a-UI","https://x.com/nickfloats/status/1724441718110425157",""
+"Barret李靖","Barret李靖","2023-11-15T01:17:02.000Z","这个网页（https://ig.ft.com/generative-ai/）以滚动交互的形式，十分生动地解释了大模型推理过程中几个重要的概念，认真看完以后，你就能够理解什么是 Token，什么是词群，如何通过概率推理出下一个 Token；什么是自注意力，如何通过自注意力理解上下文了；什么是词搜索和束搜索，如何生成高质量的文本等等。","https://x.com/Barret_China/status/1724597341708292264",""
+"吕立青_JimmyLv (, ) 2𐃏25 | building bibigpt.co","吕立青_JimmyLv (, ) 2𐃏25 | building bibigpt.co","2023-11-07T14:31:01.000Z","官宣一下今日份小项目 PipiGPT https://bibigpt.co/pipigpt
+
+“让每张照片，都有故事可讲。”
+
+GPT4-V AI 识图，文案不输
+一键生成 微信朋友圈 文案！
+
+想发朋友圈或小红书，却苦于想不到合适的文案？让我们的 AI 自动识别图片一键生成文案，让您的分享变更轻松。
+
+立即体验 https://bibigpt.co/pipigpt","https://x.com/Jimmy_JingLv/status/1721898049663021534","AI & Machine Learning"
+"宝玉","宝玉","2023-11-06T22:05:33.000Z","Assistant API已经能用了，文档也更新了
+
+https://platform.openai.com/docs/assistants/overview…","https://x.com/dotey/status/1721650049547923460","AI & Machine Learning|Programming & Development|Development Tools"
+"Geek","Geek","2023-11-04T08:35:55.000Z","Clash 被团灭后，大家是不是对自己常用协议有一种朝不保夕的感觉，刚看完不良林新出的meek协议视频，这速度，估计不到网络末日，我都不会用这个协议的。所以还是我以前推荐过的 Warp+ 作为备用梯子就挺好。
+【不良林】meek协议 https://youtu.be/Ob23SAAR1-g?si=HILqFBb3Mv_gf2Om…
+Warp+ https://x.com/geekbb/status/1663443373544583168?s=20…","https://x.com/geekbb/status/1720721524536300025",""
+"向阳乔木","向阳乔木","2023-11-02T13:40:14.000Z","今天听万维钢解读萨博斯基的《注定》，用一本书来论证为什么人没有自由意志。
+
+他甚至觉得这本书对人类社会的长期影响将超过GPT4发布。
+
+打开“安娜的档案”居然没搜到。https://zh.annas-archive.org/search?q=Determined%3A+Life+Without+Free+Will…
+
+发挥传统SEO技巧，在一堆假链中，翻到一个俄罗斯社交网站分享的文件。希望是真的，下载速度实在太慢了。","https://x.com/vista8/status/1720073331645571396","AI & Machine Learning"
+"iPaul","iPaul","2023-10-30T00:32:56.000Z","2022年中国家庭人均月收入。","https://x.com/iPaulCanada/status/1718788037134500226",""
+"orange.ai","orange.ai","2023-10-28T01:59:00.000Z","前阵子推荐过的美股财报网站 BeeBee AI，近期更新了一大波，做的越来越好了。  
+- 汇集了2000多家公司的财报，点开直接问 AI 不用找资料
+- 提供AI思维导图来理清结构
+- 新版的首页还增加了AI榜单，从全网分析热议公司信息，发现交易机会
+有需要记得收藏下：
+http://BeeBee.AI","https://x.com/oran_ge/status/1718084920680264041",""
+"李老师不是你老师","李老师不是你老师","2023-10-24T19:44:30.000Z","据悉，有太原本地汽车博主为受害者家属仗义执言，但是视频被删除","https://x.com/whyyoutouzhele/status/1716903511894712812",""
+"UNICORN","UNICORN","2023-10-17T03:17:57.000Z","境外银行卡 & 境外手机号 
+攻略全集/共12个
+
+中国银行
+汇丰
+招商永隆
+众安银行（Za Bank）
+新加坡华侨银行 OCBC
+币安VISA卡
+帕劳身份证
+美国的visa
+香港的万事达
+美国实体信用卡
+中国区WISE
+Google Voice
+中国电信澳门预付卡蓝卡
+Ultra Mobile Paygo
+giffgaff SIM
+虚拟手机号12种","https://x.com/UnicornBitcoin/status/1714118524262846563","General Tech"
+"黄赟","黄赟","2023-10-11T08:42:04.000Z","“使用 LLM 来链接这些全球免费的 API”的想法，太酷啦 !! https://t.co/CEYcI4mqC4","https://x.com/huangyun_122/status/1712025763480834501","AI & Machine Learning|Programming & Development"
+"Benn","Benn","2023-09-12T02:18:47.000Z","如何让 Chatbox 接入开源大模型，实现免费聊天？这里我分享了一个简单的小教程，可以很简单地在自己的笔记本上运行开源大模型，然后和 Chatbox 无限聊天、完全免费，数据也不发送给服务器","https://x.com/benn_huang/status/1701420060240490785","Open Source Projects|Online Courses & Resources"
+"卫斯理","卫斯理","2023-09-05T03:45:46.000Z","找到一个paypal转款到国内的比较便捷的路径：
+paypal -> wise -> 支付宝","https://x.com/imwsl90/status/1698905234792489232",""
+"Barret李靖","Barret李靖","2023-08-22T02:28:24.000Z","最近看到一款 AI Driven 的英语口语学习 APP，ELSA，https://elsaspeak.onelink.me/rEuf/cwm4yjvr，体验了一周，还是很不错的。
+
+跟其他英语学习 APP","https://x.com/Barret_China/status/1693812334354137522","General Tech"
+"卫斯理","卫斯理","2023-08-19T01:49:46.000Z","国内如果想通过开http://X.com(Twitter)获得收益，可以看看这本书。资金路劲是http://X.com(Twitter) -> Stripe -> 万里汇 -> 国内银行卡。目前我已经走通的是gumroad -> stripe -> 万里汇 -> 国内银行卡，http://X.com还在转款中，感觉问题不大...","https://x.com/imwsl90/status/1692715448125796533",""
+"Rainier","Rainier","2023-08-18T03:47:19.000Z","看了一下这个代码量也不是很大。另外这个技术也没有特别创新的地方，比如这个多目标跟踪问题，是非常成熟的技术。并没有带来很多新的价值。不过这家公司已经拿了2200万美元的投资。","https://x.com/mtrainier2020/status/1692382643743244649",""
+"黄赟","黄赟","2023-08-16T15:55:57.000Z","推友提供的这个在线工具，完成油管视频转录，效率奇高，还免费。太赞了 !!
+
+https://huggingface.co/spaces/sanchit-gandhi/whisper-jax…
+
+果然还是要多搜下，AI 工具不知不觉已经渗透每个应用角落了
+
+HuggingFace 果然也是个大宝藏 !!","https://x.com/huangyun_122/status/1691841231540863095","AI & Machine Learning|Web Development"
+"黄赟","黄赟","2023-08-16T09:21:16.000Z","这贴才需认真看，照着做的
+
+有 ChatGPT, http://Claude.ai 后，技术难度拉平到我这样只会 SQL的人，也能做个有用的小工具
+
+但，离钱更进一步，需要更多技术之外的东西，比如流量，商业分析。这神贴帮你开启思路
+
+Mark 下 - 开发产品前如何搞定需求和市场","https://x.com/huangyun_122/status/1691741908043960403","AI & Machine Learning"
+"Barret李靖","Barret李靖","2023-08-16T15:19:19.000Z","折腾了一晚上，把 Wise 的境外卡给开通了，这张卡可以绑定 Apple pay，可以购物消费，也可以 ATM 直接提款，换汇时的汇率比银行更加划算，还是比较方便的。开通比较简单，只需要护照就行了，有几点需要注意的：
+
+1）你需要切换到非中国区，如美国、英国等，我尝试的是英国，在个人信息里头设置","https://x.com/Barret_China/status/1691832015816196580","General Tech"
+"Barret李靖","Barret李靖","2023-08-16T07:27:45.000Z","看到一个把体验优化到极致的服务部署平台，Zeabur，https://zeabur.com，不需要考虑购买服务器，也不用考虑如何打包成镜像，只需要几次按钮点击，就可以把代码部署上线，流量过大的话，它还支持自动扩缩容，非常适合个人/小团队在产品初期时试水和把玩，资费是按照 Memory/vCPU","https://x.com/Barret_China/status/1691713342401106267",""
+"向阳乔木","向阳乔木","2023-08-13T09:09:52.000Z","Awesome 生成式AI工具Github列表
+https://github.com/steven2358/awesome-generative-ai…
+
+分门别类整理了很多AI工具，点击链接直达网站。
+
+不少工具以前竟没体验过，对个人来说，还是有些信息熵。","https://x.com/vista8/status/1690651875899801600","Programming & Development|Open Source Projects"
+"sundyme","sundyme","2023-08-09T12:37:35.000Z","来自HeyGen @HeyGen_Official 的新版AI人像视频太强了，真的达到了以假乱真的程度。带有轻微动态的背景，完美的手势和逼真的面容和口型，整体效果已经超过了人可以辨别的程度。看了推友的讨论，现在还有一个bug，眨眼频率过高，这个应该很容易修复。内测申请链接在下推。","https://x.com/sundyme/status/1689254597007933440",""
+"LE","LE","2023-08-08T08:34:30.000Z","直接把自己OpenAI账号下的API Key分享给别人又担心被滥用误用，找到了https://github.com/songquanpeng/one-api…，用它搭建了一个OpenAI接口代理&API Key二次分发系统，再搭配Chatbot-UI和ChatGPT-Next-Web使用，还挺不错的","https://x.com/lewangx/status/1688831037047296001","AI & Machine Learning|Programming & Development|Open Source Projects"
+"穆尼","穆尼","2023-08-07T01:37:58.000Z","这里有10个免费的AI动画工具,可以让图片和照片转换为动画。效果见视频，AI生产力工具好用推荐！
+#图片转视频工具合集 #midjourney 
+
+制作方法：上传一张（或多张）图片即可
+
+第一个.LeiaPix
+https://convert.leiapix.com","https://x.com/MooenyChu/status/1688363825534537728","AI & Machine Learning|Programming & Development"
+"新闻调查","新闻调查","2023-08-04T14:48:18.000Z","8月2日凌晨，涿州茨村大桥西堤，政府派人偷挖大堤泄洪被村民发现并制止！双方发生冲突！","https://x.com/xinwendiaocha/status/1687475554134659072",""
+"蔡霞","蔡霞","2023-08-05T10:53:15.000Z","如此的惨像是自然界的山洪暴发还是无预警的水库泄洪造成的？","https://x.com/realcaixia/status/1687778788124278784",""
+"倪爽","倪爽","2023-08-05T12:13:17.000Z","Z 站为了防止域名被封锁，推出了浏览器插件
+
+Chrome 插件：
+https://chrome.google.com/webstore/detail/z-library-finder/eebjmekegoofamhbnjoboeifabhbbddn…
+
+FirrFox 插件：
+https://addons.mozilla.org/en-US/firefox/addon/z-library/…","https://x.com/nishuang/status/1687798931948806144","Development Tools|General Tech|Business & Career"
+"谁将十万横扫三江","谁将十万横扫三江","2023-08-05T11:52:23.000Z","这是一段聊天记录，说话的人疑似正在涿州救援现场，这场对话透露出以下几个信息：
+
+1. 现在还有不少人没救出来，子弟兵某军舟桥部队前天到了，被政府劝退了；
+
+2. 政府协调的大多是玻璃钢船，但船太重进不了现场。官方又开始让前几天被劝退的河北各地救援队回来用橡皮艇；
+
+3.","https://x.com/Lslymlwxc/status/1687793671557849088",""
+"Viking","Viking","2023-08-05T02:15:53.000Z","这玩意儿有点厉害了：Sweep AI
+https://github.com/sweepai/sweep
+
+有了它等于雇了一个 AI 初级程序员，主打完美集成 Github。
+
+* 在 Github 提出一个 issue，描述你的需求。
+* Sweep 自动帮你写好规划，然后实现代码逻辑，并且提出 PR。
+* 你只需要 Review PR，然后提出意见。
+* 现在支持","https://x.com/vikingmute/status/1687648591618461696","Programming & Development|Open Source Projects"
+"Moritz Kremb","Moritz Kremb","2023-07-26T15:07:11.000Z","AI-powered CRMs are incredible.
+
+They change the way you run your business.
+
+Let me show you how an AI-powered CRM can help your business grow while saving you time:","https://x.com/moritzkremb/status/1684218814270164992","Business & Career"
+"黄赟","黄赟","2023-07-26T06:53:19.000Z","太喜欢 http://Claude.ai 这个 LLM 了
+
+拿到一份《数据库行业分析报告》，53页，3.9MB. 现在头脑一看到 PDF，就本能的反应丢给 http://Claude.ai
+
+先把脉络滤出来，然后分而治之。有系统的逐级提问，确实把自己的看论文的劲儿，提到了最高
+
+这大概就是“阅读前置”的好处，精力要留给思考","https://x.com/huangyun_122/status/1684094529098448896","AI & Machine Learning"
+"DogeDesigner","DogeDesigner","2023-07-25T07:14:57.000Z","This can’t be real!","https://x.com/cb_doge/status/1683737584101363713",""
+"johann.GPT","johann.GPT","2023-07-24T13:01:57.000Z","晚上阅读了一下微软开源的 TypeChat， 提供了一种通过 prompt  + TypeScript scheme 来实现稳定输出 JSON 格式的功能。 其中有很多 prompt 和工程实践值得我们参考，我会在这条 thread 上持续更新：","https://x.com/ProgramerJohann/status/1683462521804697600","Open Source Projects"
+"米开朗基杨","米开朗基杨","2023-07-23T14:42:28.000Z","#Claude2 网页版已经出来了，但是还没有提供 API，用 Laf 可以快速将 Claude2 接入自己的平台，几乎都不需要写什么代码，直接用 #Laf 函数市场中的模板就可以包装一个接口出来了。再加一个接入微信的模板就可以将 Claude2 接入微信公众号了，太爽了
+
+函数模板地址：https://laf.dev/market/templates/64bd2e096c294a2f97285f7f…","https://x.com/CarsonYangk8s/status/1683125431954821120","AI & Machine Learning|Programming & Development|Business & Career"
+"Tw93","Tw93","2023-07-23T11:17:40.000Z","#Pake - 利用 Rust 轻松构建轻量桌面应用，终于发布 V2.2 版本「More Awesome」
+ 重写命令行打包，更美观轻量实用不少
+ 支持了消息通知，音频/摄像头授权获取，更原生化
+ 解决了ChatGPT在打字中英文确定与回车之间的冲突
+ 优化内部下载功能、页面跳转、更加安全
+ https://github.com/tw93/Pake/releases…","https://x.com/HiTw93/status/1683073893639290880","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Tansu Yegen","Tansu Yegen","2023-07-23T03:30:18.000Z","An intriguing future awaits us","https://x.com/TansuYegen/status/1682956276169420800",""
+"Viking","Viking","2023-07-23T01:41:41.000Z","最近前端讨论最火的应该是这个 HTMX 了吧。真的是让我大开眼界了。
+
+https://htmx.org
+
+这玩意儿可以直接不用写任何 js，通过 html 上面的属性来完成一些后端的逻辑，比如发送 Aajx 请求，CSS Transition，发送 SSE 等等。
+
+看了个例子：
+图一：点击 Button，发送Post请求到","https://x.com/vikingmute/status/1682928940086870016","Web Development"
+"黄赟","黄赟","2023-07-11T15:33:33.000Z","当然，功不唐捐，至少可以温习下，如何使用 ChatGPT 生成 Xmind 脑图
+
+过程就 2点:
+
+1/  生成 markdown RAW 文本
+2/  导入 Xmind 即可
+
+好用吧 !!","https://x.com/huangyun_122/status/1678789632547504129","AI & Machine Learning"
+"orange.ai","orange.ai","2023-07-11T14:00:34.000Z","Claude 2 发布。
+数学代码推理能力增强
+加量不加价
+最大支持200K上下文","https://x.com/oran_ge/status/1678766231518851072","AI & Machine Learning"
+"宝玉","宝玉","2023-07-09T07:15:51.000Z","很好的总结","https://x.com/dotey/status/1677939607671799808",""
+"这届人类不行","这届人类不行","2023-07-08T18:55:07.000Z","《欧罗巴 · 最后之战 》第一部份。2017年出品  有史以来最好的纪录片之一。
+
+建议观看中暂停，采用以下方式核实内容：
+
+1，使用多个搜索引擎。
+2，使用合法历史资源。
+3，忽略新纳粹资源。
+
+～这部纪录片将永远改变你对世界的看法。
+
+（人肉智能翻译：三桂@Nobody197575 ）
+
+https://archive.org/details/2023-07-07-01-11-54-498-1…","https://x.com/Sam20210206/status/1677753193613398017","Online Courses & Resources"
+"𝗖𝘆𝗱𝗶𝗮𝗿","𝗖𝘆𝗱𝗶𝗮𝗿","2023-07-04T08:24:07.000Z","昨天答应大家的，发十个DeepL账号，这个账号可以换绑自己的邮箱，如果FreeAPI满足不了你的需求，可以联系我们直接帮助付费升级成Pro账号，为了对账号负责，需要有真正的需求，活动方式：
+- 说说迫在眉睫需要使用DeepL的场景
+- 说说大家DeepL好在哪里
+- 开奖时间：22:00","https://x.com/Cydiar404/status/1676144845696684032","Programming & Development"
+"Guangzheng Li","Guangzheng Li","2023-07-03T13:49:50.000Z","#工具分享 如果你想将本地 localhost 的网络暴露到互联网中，可以试试 https://tabserve.dev 这个工具。
+
+它使用 Cloudflare Worker 和 Web Worker 来创建互联网到本地主机的反向代理，无需在本地安装 CLI 等工具，没有安全隐患，还可以用 Chrome 来调试，非常不错","https://x.com/iguangzhengli/status/1675864429991444481","General Tech"
+"Jeffery Kaneda　金田達也","Jeffery Kaneda　金田達也","2023-07-02T01:12:27.000Z","#CoderAgent 看来在最快成熟
+
+它是软件工程的未来。10倍的效率提升让每位工程师变为架构师
+
+总结推荐：
+- GPT-engineer，AI编程助手，实现一键生成代码库
+- GPT-Migrate，代码语言或框架的迁移
+- Smol-developer，初级开发者，全方位合成以人为本的程序
+- Boxy，理解你的项目，快速生成并重构代码。","https://x.com/JefferyTatsuya/status/1675311437894541313","AI & Machine Learning"
+"sundyme","sundyme","2023-07-01T16:45:36.000Z","来自国内团队 Aalab @AalabCG 抗锯齿实验室的视觉数字资产管理器Found（详细介绍见下推）推出了强大的AI功能，值得关注的是这些功能以脚本的方式提供的，用户也可以编写自己的脚本调用云端的生成式模型来实现个性化的AI功能。1/3","https://x.com/sundyme/status/1675183887432155136",""
+"宝玉","宝玉","2023-06-20T01:54:32.000Z","有了Function Calling之后，Prompt就很简洁了！
+
+这是一个基于OpenAI新的Function Calling","https://x.com/dotey/status/1670973373336236032","AI & Machine Learning"
+"Lior Alexander","Lior Alexander","2023-06-18T17:47:05.000Z","GPT-Engineer just hit 12,000 stars on Github.
+
+It's an AI agent that can write an entire codebase with a prompt and learn how you want your code to look.
+
+▸ Asks clarifying questions
+▸ Generates technical spec
+▸ Writes all necessary code
+▸ Easy to add your own reasoning","https://x.com/LiorOnAI/status/1670488316532379648","AI & Machine Learning|Programming & Development|Open Source Projects"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2023-06-18T17:56:21.000Z","一个AI换发型的工具，感觉这玩意会很有市场，在想更换发型之前做一个预览看看是否符合自己的需求。
+而且现在用SD做这种工具也不是很难，这个应用只有男性应用，我记得这几天在C站也看到一个发型Lora连模型都不需要自己炼了。
+感兴趣的朋友可以做一个试试看。
+产品地址：https://barbergpt.ai","https://x.com/op7418/status/1670490650469625856","AI & Machine Learning"
+"宝玉","宝玉","2023-06-18T03:41:21.000Z","美国教育局最近发布的一份报告《AI与教学未来（Artificial Intelligence and the Future of Teaching and Learning）》，这份报告的核心是美国教育部将会使用AI技术改善教学和支持教育系统创新，但同时也必须应对预期的风险和可能的以外后果。
+
+一些具体的建议：
+1.","https://x.com/dotey/status/1670275480564506625","AI & Machine Learning|Tutorials & Learning"
+"Jeffery Kaneda　金田達也","Jeffery Kaneda　金田達也","2023-06-17T23:00:47.000Z","要编写优质的prompt，从日常实践来看，用下述结构，并且提出非常具体的要求，则基本可以让LLM输出你想要的结果
+
+ 角色、技能、个性
+ 目标
+ 具体的上下文、关键词、负面词
+ 输入规则
+ 输出规则
+ 输入输出的例子
+
+附图是两个优秀的Prompt：AutoGPT核心指令+小红书写手。都覆盖了框架的大部分","https://x.com/JefferyTatsuya/status/1670204872711630848","AI & Machine Learning"
+"宝玉","宝玉","2023-06-17T17:11:17.000Z","是时候公布这道题的答案了。正好分享一下我最近学习Prompt的一点心得：给GPTs时间思考。
+
+这是OpenAI官方公布《GPT最佳实践》的一个章节“Give GPTs time to ""think""”：https://platform.openai.com/docs/guides/gpt-best-practices/strategy-give-gpts-time-to-think… 。道理很简单，就是CoT（Chain of Though）那一套，不直接给答案，而是“思考”中间过程。","https://x.com/dotey/status/1670116920815656961","AI & Machine Learning|Tutorials & Learning|Development Tools"
+"rick awsb ($people, $people)","rick awsb ($people, $people)","2023-06-15T22:35:10.000Z","哈佛大学等知名机构对1对1辅导效果做过研究。
+结果显著！
+
+1对1辅导学生成绩比其他学生高出两个标准差，简单来说就是他们更容易进入班级的前5%。
+
+但1对1辅导非常昂贵，一门课程动辄数千美元。
+chatgpt让其变得免费，但你得用合适的提示词。
+
+这两周这样的提示词让我学习效率增加数倍。。。","https://x.com/rickawsb/status/1669473652700758016","AI & Machine Learning|Online Courses & Resources"
+"Tansu Yegen","Tansu Yegen","2023-06-02T17:20:17.000Z","Home exercises without equipment","https://x.com/TansuYegen/status/1664683366887587867",""
+"向阳乔木","向阳乔木","2023-06-01T15:52:40.000Z","从去年5月22日开始，开始践行每天更新日志，到现在已经坚持一年多。
+
+为什么必须是每天？因为我发现养成习惯的关键是每天做。
+
+起初非常痛苦，经常熬到11点多还想不出当天的写作主题。
+
+偶尔还会有些突发事件影响，比如孩子生病半夜要去看急诊，或当天有必须完成的任务，压缩写作时间。","https://x.com/vista8/status/1664298929947820033",""
+"rick awsb ($people, $people)","rick awsb ($people, $people)","2023-06-01T00:42:39.000Z","全天候的头脑风暴，瞬间的原型验证，想到即做到，chatgpt可以让每个人都变成创意无限的产品经理，让每一个产品经理都美梦成真
+
+以下10步，openai帮你创意开挂，瞬间拥有创意的放大器，灵感的潘多拉，钢铁侠的贾维斯
+（以上鸡血爆棚的广告都是gpt4写的，下面干货是私人的）
+
+为防丢失，请先收藏","https://x.com/rickawsb/status/1664069914163056640","AI & Machine Learning"
+"DecisionMade 加拿大移民","DecisionMade 加拿大移民","2023-05-31T15:28:48.000Z","突发：移民局宣布快速通道 Express Entry 新政，如下岗位将获得优先邀请：
+
+- 医护相关
+- STEM 科技工程类职业
+- 技工，如木工、水管工
+- 运输行业
+- 农业
+
+暑期开始首次，细则见移民局网站：https://canada.ca/en/immigration-refugees-citizenship.html…
+
+大概率仍旧采用现有 CRS 打分机制择优邀请，需要语言成绩，并且证明工作经历。","https://x.com/frankyuyong/status/1663930532969828353","Web Development"
+"Rainier","Rainier","2022-12-15T18:14:09.000Z","推荐这期podcast，这是很少谈及美国军工以及制造业之间的关系。嘉宾也非常实在，基本上和我的认知一致。我以为民用工业是这样，没想到军工也这样了。","https://x.com/mtrainier2020/status/1603453371532587008",""
+"Bear Liu","Bear Liu","2023-05-31T11:58:00.000Z","（中文字幕）学会利用MidJourney的AI服务InsightFace，在Discord上轻松地进行一键换脸。
+#bearAcademy #AI #MidJourney","https://x.com/bearbig/status/1663877484146720769","AI & Machine Learning|Productivity Tools"
+"orange.ai","orange.ai","2023-05-31T23:49:05.000Z","吴恩达公布了三门新的AI课程
+- 使用 ChatGPT API 构建系统
+- 使用 Langchain 构建应用
+- 扩散模型的工作原理
+特别是 langchain 的课程和资料，应用开发者都应该看看。","https://x.com/oran_ge/status/1664056437214162944","AI & Machine Learning|Programming & Development|Online Courses & Resources"
+"二大爷","二大爷","2023-05-31T17:56:40.000Z","明朝成书的《增广贤文》是一本很多中国人都在引用内容，但不知道出处的书。它算是中国人人生哲学的俚语大集，我们熟悉的“酒逢知己饮，诗向会人吟”“儿不嫌母丑，狗不嫌家贫”“人情如纸张张薄，世事如棋局局新”“穷居闹市无人问，富在深山有远亲”“路遥知马力，日久见人心”“画虎画皮难画骨，知人知面不知心”","https://x.com/tankman2002/status/1663967748534439936",""
+"orange.ai","orange.ai","2023-05-31T14:07:30.000Z","国内大语言模型的 Elo 机制排行榜。ChatGpt3.5 作为一个基准，还是被超越了。
+GPT4 才是星辰大海。
+附上链接 https://mp.weixin.qq.com/s/n7J5Tth2zmuOREtwugLbwg…","https://x.com/oran_ge/status/1663910076917112833","AI & Machine Learning"
+"vigorxu","vigorxu","2023-05-25T10:29:46.000Z","ChatGPT+麦肯锡方法论，快速了解一个行业
+
+想知道如何快速了解和学习一个全新行业吗，一篇图文手把手教会你，用AI加持麦肯锡方法论，只需几天时间就能让你速成“行业专家”
+
+ 受乔木大佬的启发，简单记录一下
+
+ 原文链接：https://ki6j1b0d92h.feishu.cn/wiki/E4I1wSQY6i2GxAkMANuc0E8anRd?from=from_copylink…","https://x.com/cryptocake777/status/1661680952953962496","AI & Machine Learning"
+"St4r","St4r","2023-05-24T18:26:01.000Z","(1/5)前几天刷到的大杀器QLoRA终于放出了论文和相关实现。单个GPU即可部署的ChatBot，甚至达到了ChatGPT 99%的能力。只需使用消费级GPU微调12个小时就可以达到97%的ChatGPT水平。同时只用4B就可以保持16B精度的效果。
+PDF: https://arxiv.org/abs/2305.14314
+Github: https://github.com/artidoro/qlora","https://x.com/xinqiu_bot/status/1661438416326909952","AI & Machine Learning|Programming & Development|Open Source Projects"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2023-05-23T12:33:17.000Z","介绍一个AI图表生成和美化应用Graphy。生成的图表非常漂亮，而且不用自己手动创建，用自然语言输入需求之后他会自动创建对应的图表。
+同时也支持对你上传的数据进行分析，给出对应的结论。做PPT必备家人们。
+这里使用：https://graphy.app","https://x.com/op7418/status/1660987259976560641","General Tech"
+"indigo","indigo","2023-05-23T22:21:34.000Z","微软在今天的 Build 大会上发布了 Copilot Stack！这是专门为 AI 驱动的软件提供的新开发模式，你可以用这种模式来实现自己的 Copilot，也能在这个框架下为 ChatGPT、Bing、Dynamics 365 和 Microsoft 365 的 Copilot 来开发新插件。整个 Stack 分为三层：体验层、协调层和模型层，具体见","https://x.com/indigo11/status/1661135309982281728","AI & Machine Learning"
+"orange.ai","orange.ai","2023-05-23T22:43:42.000Z","Windows Copilot 也要支持 plugin，一下就打开了想象空间。","https://x.com/oran_ge/status/1661140876406710272","Development Tools"
+"宝玉","宝玉","2023-05-23T00:58:13.000Z","斯坦福2023年公开课CS25 - 大语言模型与人类对齐（中英文字幕）
+
+这是斯坦福2023年公开课CS25的第二课：《Language and Human","https://x.com/dotey/status/1660812343666679815","AI & Machine Learning"
+"rick awsb ($people, $people)","rick awsb ($people, $people)","2023-05-22T19:43:32.000Z","chatgpt已经成为工作标配，但是gpt4的月费并不便宜
+为了无所不用其极的省钱，我整理了8个各有特点的免费的ChatGPT替代方案。
+即使你已经付费，这些方案可以在每小时使用gpt4的上限达到的时候，让你无缝衔接。
+建议收藏
+
+1、AutoGPT - 直接从您的浏览器使用","https://x.com/rickawsb/status/1660733147737387008","AI & Machine Learning"
+"向阳乔木","向阳乔木","2023-05-22T15:07:39.000Z","来来来，讨论下ChatGPT Plugins，真正用过，解决过你实际问题，比较高频使用的是啥？
+
+目前自己喜欢用 WebPilot、Show Me，连大家经常推荐的Wolfram、AskYourPDF都没用上。
+
+这可能跟工作场景有关，今天用WebPilot对比几款AI客服工具，生成Markdown表格效果还行。
+
+你的推荐是？","https://x.com/vista8/status/1660663721809838080","AI & Machine Learning|Development Tools|General Tech"
+"Cellier@undefined","Cellier@undefined","2023-05-22T08:07:28.000Z","产品经理的 11 个 AI 工具
+
+ 用户研究、反馈分析 → Kraftful https://kraftful.com
+
+ 脑图 → Whimsical https://whimsical.com/ai-mind-maps
+
+ 画原型 → Uizard https://uizard.io/autodesigner/
+
+ 项目管理 → Taskade https://taskade.com
+
+ 写邮件 → Hypertype https://hypertype.co/usecase","https://x.com/cellier_/status/1660557977164845058","Design & UX"
+"Jas Singh","Jas Singh","2023-05-21T22:53:19.000Z","Start building with Dante for free below","https://x.com/TheJasSingh/status/1660418521795530752","Open Source Projects"
+"Cellier@undefined","Cellier@undefined","2023-05-19T08:51:06.000Z","给开发者的 8 个 AI 工具：
+
+ AI 写网页 → https://heyleia.com/welcome
+
+ AI WordPress 建站工具 → http://10web.io
+
+ 码代码助手 → http://bito.ai
+
+ VSCode 插件 → http://gpt95.com
+
+ 解决 Bug → http://jam.dev/jamgpt
+
+ 生成 SEO 页面 →","https://x.com/cellier_/status/1659481796843831297","AI & Machine Learning|General Tech"
+"Kris Kashtanova","Kris Kashtanova","2023-05-19T05:49:37.000Z","wow wow wow","https://x.com/icreatelife/status/1659436126053040128",""
+"Wey Gu 古思为","Wey Gu 古思为","2023-05-18T03:08:57.000Z","最近用了一段时间 https://chatdoc.com ，感觉还不错，免费额度算是慷慨，聊了一下团队有文档处理的背景，推荐给了几个高校非 cs 背景的同学，反馈也不错，是典型 llm niche 场景了 希望能做下去。","https://x.com/wey_gu/status/1659033304040108033","AI & Machine Learning"
+"sundyme","sundyme","2023-05-18T13:55:16.000Z","StabilityAI 推出其文本生成图像用户界面DreamStudio的开源版本：StableStudio，并支持插件。目前需要配合DreamStudio API key才能使用，未来会支持使用Web GPU和stable-diffusion-webui进行本地推理，还计划推推出ControlNet工具和桌面安装程序。","https://x.com/sundyme/status/1659195953692422148","Programming & Development|Open Source Projects|General Tech"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2023-05-18T16:51:13.000Z","我尝试了一下自然语言编程工具Dify，前几天在我的周刊里推荐过。
+花了20分钟用这个应用写了一个东西，非常惊艳，完全没有写代码。如果没有Dify的话，我可能需要很长时间才能搞定它。
+这个应用可以根据简短主题生成Midjourney提示词，效果很好。接下来我会分享一些创建过程，让大家更加了解这个平台。","https://x.com/op7418/status/1659240231642746880","AI & Machine Learning"
+"宝玉","宝玉","2023-05-17T19:36:28.000Z","SoundStorm：高效并行音频生成
+
+SoundStorm是Google发布的一个用于高效、非自回归音频生成的模型。
+
+看了下项目首页上的演示，我觉得生成速度还罢了，它的演示音频让我觉得厉害的地方是只要3秒的样本，就能按照原本说话的音色生成后续的音频，而且很自然。","https://x.com/dotey/status/1658919431064436737",""
+"亮子纠缠AI","亮子纠缠AI","2023-05-16T08:59:24.000Z","新网站上线，ChatGPT-3.5套壳，主要功能：
+
+1. 免翻墙，免key，只需要手机号注册即可使用。
+2. 每个账户免费token（积分）暂定8万个。
+3. 显示每次对话的token用量。
+
+网址：https://backre.com","https://x.com/ailiangzi/status/1658396721481928704","AI & Machine Learning"
+"indigo","indigo","2023-05-16T07:31:46.000Z","周末要给湛庐做个直播分享，特意整理了一份我自己的常用 AI 工具集，先在推上分享给大家！日常使用，真心推荐，绝非拉流量的""空心列表""
+
+1. ChatGPT 绝对是对话 AI 的主力工具，Claude 偶尔在文章创作时用用，Poe 中的 Bots 会很有趣，例如那个 Midjourney 提示词 https://poe.com/midjourney
+
+2.","https://x.com/indigo11/status/1658374668880068609","AI & Machine Learning"
+"Cellier@undefined","Cellier@undefined","2023-05-15T06:28:14.000Z","1. http://Vidcatter.io - 解析提炼视频内容的移动端工具
+
+ 2. https://oto.work/product/proposal… - 帮自由工作者一键生成提案
+
+ 3. http://Wnr.ai - Prompt 模版
+
+ 4. https://headshotpro.com - AI 专业形象照生成
+
+ 5. https://brancher.ai - AI 分分钟创建 App
+
+ 6.","https://x.com/cellier_/status/1657996292826746886","Open Source Projects|General Tech"
+"orange.ai","orange.ai","2023-05-11T22:42:04.000Z","Google 的一堆产品需要在 lab 申请 waitlist，但是打开之后都提示你的账号还不支持 lab，今天终于找到问题所在。
+解决办法是到 Google 账户里把自动添加的简体中文语言去掉，只留英文，并把自动添加语言功能关掉（就是被它坑了）。如图。
+之后连上美国梯子，到这里申请吧
+https://labs.withgoogle.com","https://x.com/oran_ge/status/1656791811996938240",""
+"Tw93","Tw93","2023-05-11T14:37:07.000Z","#工程师工具 今天给申请到了 ChatGPT Plugin 的权限，想聊聊体验和如何申请。
+使用体验有些震惊到我，试想后面成熟了，YY","https://x.com/HiTw93/status/1656669771100979206","AI & Machine Learning|Development Tools"
+"Jim Yu","Jim Yu","2023-05-10T03:55:24.000Z","看看 Code Interpreter 有多么顽强
+twitter 限制视频文件比较长, 所以拆分多个 twitter 见谅.
+我从网上随便找个数据, 然后整理文件上传上去
+然后直接提了个需求: 用条形图显示各省的人均 GDP 并进行排序. 
+可以看到 Code Interpreter 会进行各种尝试, 直到完成任务.","https://x.com/ivyliner/status/1656145889830772737",""
+"Tw93","Tw93","2023-05-10T14:16:26.000Z","使用 #Pake 打包 ChatGPT Mac 的朋友可以更新下版本，修复了一下 ChatGPT 官方升级样式兼容问题，沉浸式头部更加自适应了。https://github.com/tw93/Pake/releases/latest/download/ChatGPT.dmg…","https://x.com/HiTw93/status/1656302179983167488","AI & Machine Learning|Programming & Development|Open Source Projects"
+"indigo","indigo","2023-05-09T23:06:00.000Z","Meta 最近常常放大招，今天发布了新的开源多模态模型 ImageBind，可以将文本、音频、视觉、温度还有运动数据流串联在一起，形成一个单一的 embedding space，可以让机器能从多维度来理解世界，也能创造沉浸式的多感官体验，Metaverse 需要 AIhttps://ai.facebook.com/blog/imagebind-six-modalities-binding-ai/…","https://x.com/indigo11/status/1656073058673905666","AI & Machine Learning|Web Development|Open Source Projects"
+"龙爪槐守望者","龙爪槐守望者","2023-05-09T13:24:05.000Z","AI’MWISE —— 跨平台 Stable Diffusion 部署器
+链接：https://lyxjn6u94p.feishu.cn/docx/TkkZd2xjgo7hE6xv8ogcrqdnnX9…
+基于 vladmandic 版本的 Stable Diffusion 源码开发跨平台一键部署启动器，支持在 Windows、macOS、Linux 上一键部署 Stable Diffusion。支持全系列 N 卡、A 卡、M1 芯片，适配 kitchen 主题界面中文汉化，开箱即用。","https://x.com/ftium4/status/1655926617544486913","AI & Machine Learning"
+"orange.ai","orange.ai","2023-05-09T23:03:45.000Z","OpenAI 最大的竞争对手 Anthropic 公布了 Claude 最新的 AI 宪法。
+《Claude’s Constitution 克劳德宪法》
+它为语言模型提供了由宪法确定的明确值，而不是通过大规模人类反馈隐式确定的值。
+它使人工智能系统的价值更容易理解，也更容易根据需要进行调整。
+https://anthropic.com/index/claudes-constitution…","https://x.com/oran_ge/status/1656072495588597760","AI & Machine Learning"
+"AI 托我给您带个话","AI 托我给您带个话","2023-05-09T03:07:17.000Z","https://dify.ai
+
+Dify 是一个易于使用的 LLMOps 平台，团队可以基于 GPT-4 等模型开发 AI 应用程序并进行可视化操作。
+
+无论是内部团队使用还是外部发布，您都可以在 5 分钟内部署应用程序。
+
+Dify 提供了多种应用程序类型和模板，包括 AI 聊天机器人、代码转换器、SQL","https://x.com/AIWhispers4U/status/1655771391449518082","AI & Machine Learning"
+"orange.ai","orange.ai","2023-05-08T22:54:57.000Z","AI 短视频制造机 ，自动把长视频截取成短视频，自动加综艺字体，自动加Emoji，感觉以后国内的综艺剪辑完全可以 AI 化","https://x.com/oran_ge/status/1655707892979494912",""
+"indigo","indigo","2023-05-08T02:47:07.000Z","Nvidia 的黄老板和 OpenAI 的首席科学家 Ilya Sutskever 有一个对谈 https://youtu.be/goOa0biX6Tc
+
+@ilyasut 表示 GPT 的确只是个神经网络语言模型，它被训练出来只是要预测下一个单词。但如果你训练得足够好，它就能很好地掌握事物之间的统计相关性，这就意味着 GPT 真正学习的是一个「世界的投影」","https://x.com/indigo11/status/1655403931835711491","AI & Machine Learning"
+"luolei","luolei","2023-05-03T03:07:24.000Z","昨天这条推下，有朋友评论提到 AWS 的 CloudFront，刚刚把 AWS CDN 也套上了，其他条件一样，又测试了下，这 CloudFront 是犀利*2了呀。不仅带宽提升将近10倍，延迟也比 Cloudflare 更低，厉害了贝佐斯","https://x.com/luoleiorg/status/1653597093418905601","Programming & Development"
+"Anil Chandra Naidu Matcha","Anil Chandra Naidu Matcha","2023-05-02T17:32:55.000Z","This is crazy. 
+
+Using @LangChainAI, 
+
+Create app like https://sitegpt.ai or https://chatbase.co in less than 40 lines of code !!!
+
+Chat with any website and that too for free !!!","https://x.com/matchaman11/status/1653452520331808769","AI & Machine Learning|General Tech"
+"sundyme","sundyme","2023-05-02T09:28:36.000Z","一个新的AI自动剪视频工具Opus Clip，可以一键将一个长视频生成10个短视频，自动裁切人物主体，自动字幕并添加emoji，短视频创作者的利器。网站可以直接输入一个YouTube视频地址进行体验。适合多人对话类或采访类的视频。
+https://opus.pro","https://x.com/sundyme/status/1653330639205314561",""
+"Jeffery Kaneda　金田達也","Jeffery Kaneda　金田達也","2023-05-02T03:02:11.000Z","随着LLM的成熟，自然语言成为与计算机进行最自然的交互方式。例如：
+
+客服机器人收到客户自然语言的请求 ""帮我定晚上6点的位置""
+企业工作流收到指令 ""给一个月未活跃的用户发邮件介绍他最感兴趣的新产品""
+
+那如何与传统软件进行对话呢？目前有以下几种能将自然语言转换为传统API调用的模型(1/N)","https://x.com/JefferyTatsuya/status/1653233394971705344","AI & Machine Learning|Programming & Development"
+"Sully","Sully","2023-05-01T22:10:16.000Z","Probably one of the most insane prompts for education. 
+
+Found on openai' s discord: Mr. Ranedeer, your AI-Tutor. 
+
+You can customize the style, level reasoning, etc. Works ok ish with plugins too.","https://x.com/SullyOmarr/status/1653159933079359488","AI & Machine Learning|Productivity Tools|Tutorials & Learning"
+"Harry Yep","Harry Yep","2023-05-01T20:43:56.000Z","Chat Chat 开源啦
+https://github.com/okisdev/ChatChat…
+
+支持了几乎所有 API，包括不局限于 OpenAI, Azure, Claude, Hugging Face 等
+支持了 Plugins，可以搜索内容和总结网页了
+支持分享记录了
+支持云端存储记录和个人设置
+
+还有还有…
+
+快来体验吧 https://chat.okisdev.com","https://x.com/okisdev/status/1653138205934231575","AI & Machine Learning|Programming & Development|Open Source Projects"
+"AI 托我给您带个话","AI 托我给您带个话","2023-04-29T13:40:31.000Z","https://audiopen.ai/?aff=5jKDX
+
+AudioPen 是一款将混乱的思维转化为清晰文本的工具，只需录音，然后开始胡言乱语，AudioPen 会将其整理成清晰的文字。","https://x.com/AIWhispers4U/status/1652306872148586496",""
+"orange.ai","orange.ai","2023-04-27T22:31:35.000Z","用浏览器IDE replit 第一次体会到了 AI 写代码的乐趣。
+不用配置python环境，直接就能写出来个小游戏，写出来就能直接玩。
+（而本地的装了一大堆包之后还是跑不起来。。","https://x.com/oran_ge/status/1651715742801477632","Programming & Development"
+"James Pog","James Pog","2023-04-26T19:40:35.000Z","This is crazy.. but it might just work 
+
+Want to protect your @LangChainAI / #LLM apps from prompt-injection attacks ? 
+
+Here's one rough idea + code snippet, Prompt and technique explained","https://x.com/jamescodez/status/1651310321016111104","AI & Machine Learning|General Tech"
+"lencx","lencx","2023-04-22T10:16:36.000Z","Preview: #NoFWL - The Next Generation AI Desktop Application with Infinite Possibilities.
+#Poe #ChatGPT","https://x.com/lencx_/status/1649718839293403139","AI & Machine Learning|Open Source Projects|Development Tools"
+"向阳乔木","向阳乔木","2023-04-22T15:41:53.000Z","刚翻Gmail邮箱，看到Producthunt推送的一个AI应用。
+
+https://camelagi.thesamur.ai
+
+设定主题任务，设定 AI 机器人身份，比如马斯克、乔布斯等，让AI机器人间聊天讨论，帮助你找思路和解决方案。
+
+体验需要自带key，类似AutoGPT变种，但使用场景很有意思。","https://x.com/vista8/status/1649800699721687046","AI & Machine Learning"
+"Viking","Viking","2023-04-22T01:48:59.000Z","简单简历 http://easycv.cn 更新了一个 React 工程师的范本：
+
+http://r.easycv.cn/react 欢迎参考收藏使用。
+
+面向简历编程要做到几点：
+
+1 技术栈要新(很功利但是有效)，
+Jotai 或者 Zustand 比 Redux 更吸引眼球。
+Radix UI 比 Ant Design 吸引眼球。
+Next.js / Astro / Remix 锦上添花。","https://x.com/vikingmute/status/1649591092495650816","Programming & Development|Web Development|Design & UX"
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2023-04-22T03:54:52.000Z","Whisper JAX: 最快的 Whisper API。
+Whisper JAX是Whisper API的增强版本，比原有的Whisper快了70多倍。2小时的播客只需要30秒就能转录完成。在huggingface尝试。
+https://huggingface.co/spaces/sanchit-gandhi/whisper-jax…","https://x.com/op7418/status/1649622775487930368","AI & Machine Learning|Programming & Development|Web Development"
+"LE","LE","2023-04-22T16:06:35.000Z","我用 https://github.com/tw93/Pake 打包了https://github.com/Yidadaa/ChatGPT-Next-Web… 的网页生成了桌面 App，效果挺好的","https://x.com/lewangx/status/1649806914728120321","AI & Machine Learning|Programming & Development|Open Source Projects"
+"nash_su - e/acc","nash_su - e/acc","2023-04-22T04:04:39.000Z","开源文字转语音模型 Bark
+英文是真的牛逼，中文是真的拉胯...效果见视频
+- 支持生成简单的音效、背景噪音
+- 支持大笑、叹息、哭泣
+- 英文效果牛逼
+- 还能生成歌曲 
+https://github.com/suno-ai/bark","https://x.com/nash_su/status/1649625237435318272","Programming & Development|Open Source Projects"
+"lencx","lencx","2023-04-21T07:46:35.000Z","NoFWL 功能预告，流式输出。连续多天更新文章，累了。现在收收心，开始写代码。不过最近写文章也给我带来了一些新灵感，下一次发版肯定会有很多精彩的功能…
+
+项目地址：https://github.com/lencx/nofwl
+#ChatGPT #NoFWL","https://x.com/lencx_/status/1649318699726417921","AI & Machine Learning|Programming & Development|Open Source Projects"
+"AI Breakfast","AI Breakfast","2023-04-21T15:08:30.000Z","“Bark” is a new open source text-to-speech model that emphasizes more natural sounding imperfections in human speech
+
+Listen to the demo:","https://x.com/AiBreakfast/status/1649429912951070720","Open Source Projects|Tutorials & Learning"
+"yihong0618","yihong0618","2023-04-21T15:24:19.000Z","做完了，之前做的扇贝每日单词自动发送到 tg.
+收到个邮件就直接加了新功能。
+自动生成一篇这些单词组成的短文，再利用 edge-tts 变成 mp3 发送到 tg. 帮忙学习英语，欢迎来玩。
+链接：
+https://github.com/yihong0618/shanbay_remember…","https://x.com/yihong0618/status/1649433890032082944","Programming & Development|Open Source Projects"
+"倪爽","倪爽","2023-04-16T03:55:15.000Z","怎么在 iOS、Android 的全局层面使用 ChatGPT
+
+目前手机上使用 ChatGPT，要么是浏览器访问 ChatGPT 官网页面， 要么使用某个 APP，要么使用“捷径”…有没有一个更加全局层面的用法，让我们在“任何地方”使用 ChatGPT？
+
+的确有个方法：使用 ChatGPT 键盘 / 输入法
+
+https://nishuang.net/%e8%ae%be%e8%ae%a1-%e6%80%8e%e4%b9%88%e5%9c%a8-ios%e3%80%81android-%e7%9a%84%e5%85%a8%e5%b1%80%e5%b1%82%e9%9d%a2%e4%bd%bf%e7%94%a8-chatgpt/…
+
+#设计参考","https://x.com/nishuang/status/1647448543941079042","AI & Machine Learning|General Tech"
+"马东锡 NLP","马东锡 NLP","2023-04-15T23:37:14.000Z","关于AutoGPT的疑惑, 它到底有没有CoT?
+
+昨天发了关于AutoGPT的thread，断言它的prompt没有CoT是它的致命缺陷。
+
+今日重新思考了这个问题，并在两位读者的指正和讨论下，重新看了AutoGPT的代码，整理了一下思考，感觉昨天的结论下的有些不严谨。
+
+那么AutoGPT到底有没有CoT?","https://x.com/dongxi_nlp/status/1647383612931870720","AI & Machine Learning"
+"Aaron Ng","Aaron Ng","2023-04-15T19:56:23.000Z","Here’s a ChatGPT bot you can use with your team in Slack.
+
+1. DM it directly.
+2. Or tag it in a channel and it’ll thread.
+
+GitHub: https://github.com/aaronn/slack-gpt…","https://x.com/localghost/status/1647328031575535616","AI & Machine Learning|Programming & Development|Open Source Projects"
+"宝玉","宝玉","2023-04-15T23:06:35.000Z","LangChain有这安全隐患吗？所有Prompt都能远程执行任意python代码？","https://x.com/dotey/status/1647375897312239616","AI & Machine Learning|Programming & Development"
+"nash_su - e/acc","nash_su - e/acc","2023-04-15T23:16:31.000Z","最高5倍提速，whisper 加入苹果引擎ANE支持！
+OpenAI 开源 ASR 模型加入了ANE支持，M1芯片可提速3倍，M2芯片可提速5倍
+ggerganov 大神的 whisper.cpp 项目越来越强悍了，目前只支持 encoder，但是性能已经很强了
+https://github.com/ggerganov/whisper.cpp…","https://x.com/nash_su/status/1647378397193207808","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Simon7x","Simon7x","2023-04-15T07:41:05.000Z","新版本已经提交了，苹果给力点呀 
+功能：
+- 完全免费
+ - 并发消息，同个对话，对话切换都可以 
+- 全局快捷键唤起 - 选择文字，快捷键自动粘贴，支持 OCR 
+- 使用 Appkit 开发，支持 macOS 12
+- iCloud 同步
+欢迎下载","https://x.com/FlashSnail/status/1647142986835431424","General Tech"
+"宝玉","宝玉","2023-04-15T07:29:33.000Z","这个WebLLM的模型太牛了，真的是在浏览器里面离线提供一个ChatGPT的服务，而且还能支持中文，可以翻译中文！
+
+我用的是Macbook Pro M1，按照它演示网站介绍用Chrome Canary并启用了WebGPU下运行的
+
+这是演示视频","https://x.com/dotey/status/1647140085433810944","AI & Machine Learning|General Tech"
+"向阳乔木","向阳乔木","2023-04-15T10:44:12.000Z","最棒的AutoGPT工具 http://cognosys.ai，完全免费，不用key。
+
+1. Name： 给bot起个名（随便取不影响）
+2. Objective： 给AI定个目标。比如：找出中文Twitter圈最值得关注的人。
+
+可定义子任务，也可以勾选Automatic tasks（懒人福音）。支持中文，但结果英文。
+网站：https://cognosys.ai/create","https://x.com/vista8/status/1647189070190366720","AI & Machine Learning"
+"Jintao Zhang 张晋涛","Jintao Zhang 张晋涛","2023-04-11T21:08:00.000Z","这相当于在浏览器通过可视化方式中部署一个 #AutoGPT  ，自己定义目标，让 #GPT4 来按照目标持续执行，矫正，存储历史数据，最终达成目标。
+
+* 可以联网
+* 长时间记忆
+* 与网站或用户交互","https://x.com/zhangjintao9020/status/1645896502873825280","AI & Machine Learning"
+"Itamar Golan","Itamar Golan","2023-04-10T18:16:48.000Z","ChatGPT is so last month 
+
+ Stanford/Google researchers just dropped some mindblowing new research on generative agents, and it's like they brought Westworld to life. 
+
+Here's what you should know
+
+Using a simulation video game they created, researchers made 25","https://x.com/ItakGol/status/1645491031071236120","AI & Machine Learning"
+"rick awsb ($people, $people)","rick awsb ($people, $people)","2023-04-10T21:20:28.000Z","gpt4/ai的进展飞速而且实用。
+
+这两天精彩更新如下，为免错过，请先收藏
+
+@asimdotshrestha 做了一个web界面的auto gpt：http://agentgpt.reworkd.ai，墙裂建议尝鲜。我试了让他直接给我总结google上过去24小时关于ai的最新新闻，结果是，我决定以后再也不会用google浏览新闻了","https://x.com/rickawsb/status/1645537251613630466","AI & Machine Learning|Programming & Development|General Tech"
+"AK","AK","2023-04-09T17:26:23.000Z","Grounded-Segment-Anything: Marrying Grounding DINO with Segment Anything & Stable Diffusion & BLIP - Automatically Detect , Segment and Generate Anything with Image and Text Inputs
+
+github: https://github.com/IDEA-Research/Grounded-Segment-Anything…
+@Gradio demo: https://github.com/IDEA-Research/Grounded-Segment-Anything/blob/main/gradio_app.py…","https://x.com/_akhaliq/status/1645115958594351106","AI & Machine Learning|Programming & Development|Open Source Projects"
+"宝玉","宝玉","2023-04-09T04:52:08.000Z","现在Mac原生的开源客户端不多，这个看着不错","https://x.com/dotey/status/1644926145131958276","Open Source Projects"
+"orange.ai","orange.ai","2023-04-09T13:19:36.000Z","现在 GPT4 的资源非常稀缺，API 申请也迟迟不来，于是又开始用 New Bing，好歹也是个 4 。
+但是官方限制很多，又要求难用的Edge浏览器。试了两个其他的方案，一个是Chrome插件，在Google搜索时展示 NB 的结果，听起来很美好，实测很慢。
+另一个这个客户端，用下来非常的推荐
+https://github.com/dice2o/BingGPT","https://x.com/oran_ge/status/1645053851870052354","AI & Machine Learning|Programming & Development|Open Source Projects"
+"luolei","luolei","2023-04-09T09:47:10.000Z","在有公网的情况下，打开端口转发，我分别用手机和 MacBook ，配合手机的 5G 和 4G 热点，通过 Moonlight 直接远程连回家里的 PC 串流，流畅度惊人，拿来办公肯定没问题，拿来玩游戏都可以，感觉以后出去带个平板或者笔记本就好了，只要网络能有个 30Mbps，连回自家电脑还挺爽的。","https://x.com/luoleiorg/status/1645000392806375424",""
+"歸藏(guizang.ai)","歸藏(guizang.ai)","2023-04-09T12:50:21.000Z","一份关于大语言模型的调研论文，有大概50页。非常的全面而且内容很新。
+介绍了大语言模型的背景、关键发现和主流技术，回顾了LLMs的最新进展。特别是，我们重点关注LLMs的四个主要方面，即预训练、适应调整、利用和容量评估。
+https://arxiv.org/abs/2303.18223","https://x.com/op7418/status/1645046491923488769","AI & Machine Learning"
+"Julian (Jiayuan) Zhang","Julian (Jiayuan) Zhang","2023-04-09T05:56:40.000Z","Copilot Hub 新增加了邮箱的登录方式，另外现在即使没有登录也能能够查看别人创建的 Copilot 了。
+
+最近一段时间会优化整个创建 Copilot 的流程：
+
+1. 支持更多、更大的数据集
+2. 简化整个创建流程
+3. 根据不同的主题建设 PGC 的 Copilot（类似现在平台上的 Steve Mind）
+
+https://app.copilothub.co","https://x.com/tisoga/status/1644942382297927681","General Tech"
+"yetone","yetone","2023-04-05T07:15:39.000Z","因为免费的 OpenAI API Key 到期无法使用的大家不要担心，这个 PR release 后 OpenAI Translator 也可以不依赖于 OpenAI API Key 就能使用了！！！！！！！","https://x.com/yetone/status/1643512707226951680","AI & Machine Learning|Programming & Development|Tech News"
+"orange.ai","orange.ai","2023-04-03T01:10:13.000Z","Typora 各种小问题，越用越觉得不爽了。
+Obsidian 则是越用越觉得神奇。
+今天装了 pandoc 之后，markdown 转 html，转 epub 都很方便。","https://x.com/oran_ge/status/1642695967974764545","Web Development"
+"Cheng","Cheng","2023-04-03T01:43:47.000Z","基于 ChatGPT-Next-Web（https://github.com/Yidadaa/ChatGPT-Next-Web…） Fork搭建了一个 ChatGPT 的 Web 版本，借助 MenubarX 直接放在菜单栏，既轻量、环保，还能免科学上网直接访问。","https://x.com/scomper/status/1642704417727344640","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Barret李靖","Barret李靖","2023-04-03T17:00:50.000Z","http://replicate.com 提供了 Model as a Service 的服务，大大降低了普通人玩机器学习的门槛。
+
+写了一个在线 text2image 的工具，https://github.com/barretlee/chatgpt-text-to-midjourney-image…，操作流：将文案送给 ChatGPT 生成可用于图片模型的 Prompt 后，交给 Replicate 服务产出图片，速度还是蛮快的，大概 15s 左右出图。","https://x.com/Barret_China/status/1642935199347638273","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Barret李靖","Barret李靖","2023-04-03T03:08:03.000Z","好多调用 ChatGPT 的客户端都是直接使用的 http://api.openai.com，这个接口很显然是访问不通的，好在有些良心作者还提供了一个自定义 API 域名的入口，在 Cloudflare Worker 上写了一个简单的代理，用起来顺手多了，省得我一直在本机挂全局代理。
+
+代码放到了这里：https://github.com/barretlee/cloudflare-proxy…","https://x.com/Barret_China/status/1642725620798087168","AI & Machine Learning|Programming & Development|Open Source Projects"
+"orange.ai","orange.ai","2023-04-02T08:56:51.000Z","域名邮箱很多家都提供，为什么要用 Cloudflare 呢？
+因为方便接下来做这个：
+https://github.com/noobnooc/noobnooc/discussions/9…","https://x.com/oran_ge/status/1642451014677827584","Programming & Development|Open Source Projects"
+"orange.ai","orange.ai","2023-04-02T03:19:54.000Z","直接根据笔记展开讨论，直接生成文章，，感觉如何？","https://x.com/oran_ge/status/1642366215866945539",""
+"章工","章工","2023-04-02T03:22:45.000Z","ChatDOC – 让 ChatGPT 与 Word 文档对话，自动提出最重要的 5 个问题","https://x.com/435hz/status/1642366932564230145","AI & Machine Learning"
+"李明亮等 100 万人","李明亮等 100 万人","2023-03-28T02:35:44.000Z","这个项目做的真是精致","https://x.com/mth_li/status/1640543164812656640",""
+"Rainier","Rainier","2023-03-26T16:20:08.000Z","这哥们把llama，whisper，TTS做到一起了。全部本地运行。","https://x.com/mtrainier2020/status/1640025854481940480",""
+"orange.ai","orange.ai","2023-03-25T12:22:38.000Z","GPT-4 ，人类迈向AGI的第一步（上半）
+文章节选+翻译了本月最重要的一篇论文的内容
+该论文是一篇长达154页的对 GPT-4 的测试。微软在很早期就接触到了 GPT-4 的非多模态版本，并进行了详尽的测试。
+论文不管是测试方法还是测试结论都非常精彩，强烈推荐
+https://orangeblog.notion.site/GPT-4-AGI-8fc50010291d47efb92cbbd668c8c893…","https://x.com/oran_ge/status/1639603696547028992","AI & Machine Learning|Productivity Tools"
+"Jesse Lau 遁一子","Jesse Lau 遁一子","2023-03-25T04:20:44.000Z","midjourney seed + img2img基本可以实现角色切换到其他场景。调节iw 参数， 相对而言是傻瓜化一点。
+
+david LaChapelle photograph of a young Chinese woman [original img link] and a dog happy in a field of daisies, --q 2 --s 750  --iw 0.9 --seed 12345
+
+角色原图：
+https://x.com/jesselaunz/status/1637602051277606913?s=20…","https://x.com/jesselaunz/status/1639482422420193280","AI & Machine Learning|General Tech"
+"Hao Chen","Hao Chen","2023-03-25T13:01:56.000Z","用了两天 New Bing，报错 Sorry, looks like your network settings are preventing access to this feature. 看来微软也跟 OpenAI 一样封和各种IDC 的 IP 了，把梯子套上了 Cloudflare Warp，一切又恢复了。更新了一下科学上网的文档：https://github.com/haoel/haoel.github.io#94-cloudflare-warp-%E5%8E%9F%E7%94%9F-ip… 上网太难了，两头封，在夹缝中生存……","https://x.com/haoel/status/1639613589505064960","AI & Machine Learning|Programming & Development|Open Source Projects"
+"小众软件","小众软件","2023-03-25T05:23:38.000Z","ChatDOC – 让 ChatGPT 与 Word 文档对话，自动提出最重要的 5 个问题 https://ift.tt/skWgTYe","https://x.com/appinn/status/1639498254546239488","AI & Machine Learning"
+"倪爽","倪爽","2023-03-23T16:51:09.000Z","大家可能听说了，我一直想用 GPT 建立个人知识库，想把我在推特上发表的 385 万字转化为数字版本克隆的我
+
+今天有小进展，我成功创建了 21% 版本的“我”
+
+用了 @Tisoga 开发的 Copilot Hub，它支持自己上传语料创建虚拟角色，让你用 ChatGPT 的方式向角色提问
+
+1/
+
+#设计参考","https://x.com/nishuang/status/1638946496098729984","AI & Machine Learning"
+"郭宇 guoyu.eth","郭宇 guoyu.eth","2023-03-22T05:06:25.000Z","今天试用了一会儿 GPT-4 支持的代码编辑器 Cursor。不禁开始思考，这到底是软件开发的未来？还只是未来的一种扁平化投影呢？","https://x.com/turingou/status/1638406757935616000","AI & Machine Learning"
+"LE","LE","2023-03-22T11:18:21.000Z","最近我通过 @yihong0618 的开源项目了解到了两个好玩的 Python 库：
+
+- twint  不需要 Twitter 的 API 下载用户的推文喂 GPTIndex https://github.com/twintproject/twint…
+- edge-tts 不需要使用 Edge/Windows，不需要申请 API key 就可以使用微软的文字转语音服务，用来做ChatGPT 语音对话 https://github.com/rany2/edge-tts/","https://x.com/lewangx/status/1638500355507093509","AI & Machine Learning|Programming & Development|Open Source Projects"
+"Tinyfool","Tinyfool","2023-03-22T03:39:41.000Z","上午给以前的同事好朋友讲了讲哪些chatgpt应用可以做，怎么做，讲了一个多小时。其实怎么会是让程序员失业呢。这是人类走到了一个新路径，有无数的App，网站需要重新，加入很多功能。这是新的机会啊，很多以前做不了的东西可以做了啊，比如 https://pandagpt.io 以前你一家万人软件公司也写不出来","https://x.com/tinyfool/status/1638384928999243777","AI & Machine Learning|General Tech"
+"orange.ai","orange.ai","2023-03-12T08:52:04.000Z","介绍一下 Chat Youtube ，看到一个视频时候，直接把链接丢给它，十秒钟后就可以随便提问了。
+比如这个视频直接问结论就好了。
+https://chatyoutube.com","https://x.com/oran_ge/status/1634839666338983937",""
+"CryptoNerdCn","CryptoNerdCn","2023-03-11T23:22:23.000Z","微软悄悄的发布了一个基于ChatGPT的系统Visual ChatGPT，一个利用ChatGPT来进行你说我画的系统。传统（并没有）的你说我画系统如Stable Diffusion已经广为人知，这次的V ChatGPT和他们有什么不同呢？
+接着这个机会，我决定用ChatGPT工具链来解读ChatGPT家族新添的一员。","https://x.com/cryptonerdcn/status/1634696297247838210","AI & Machine Learning"
+"阿尼欧Tiffany","阿尼欧Tiffany","2023-03-12T08:56:19.000Z","GitHub又发现一款 ChatGPT / OpenAI API 的开源桌面客户端“Chatbox”，开源 OpenAI API 跨平台桌面客户端，Prompt 的调试与管理工具，也可用作 ChatGPT Plus 平替。ChatBox 帮你在本地保存所有聊天记录和 prompt，防止在线服务的数据丢失。帮助你设计、调试和管理 prompt，让你更好地操作 AI 模型。","https://x.com/GcZsmkv/status/1634840733470588928","AI & Machine Learning|Programming & Development|Open Source Projects"
+"章工","章工","2023-03-08T03:26:04.000Z","可以用：
+- 用http://Perplexity.ai 代替 Google；
+- 用 Poe 代替 ChatGPT.
+- 用 Promptable 代替 OpenAI Playground.
+- 用Elicit 代替 Google Scholar.","https://x.com/435hz/status/1633308073510019075","AI & Machine Learning"
+"Megabits","Megabits","2023-03-06T04:07:42.000Z","日本人用 GPT 做了个赛博佛祖草","https://x.com/Megabits_mzq/status/1632593772830916610","AI & Machine Learning"
+"老司机","老司机","2023-03-03T22:02:11.000Z","一个十岁的强奸犯的黑暗人生，说是假的慢一点，这是央视《冷暖人生》里播出的！看了以后，再慢慢细品，生活在你的祖国你还没有倒晦，真的要偷偷的乐呢！","https://x.com/h5LPyKL7TP6jjop/status/1631777012389126144",""
+"零零發","零零發","2023-03-02T09:21:00.000Z","感谢大家！我在Twitter上把Glarity推荐给大家4天时间，用户从400+涨到了4000+ 。
+这是一款没什么娱乐性的工具软件，#Glarity 不在于一时能给大家带来什么热闹或者有趣的内容，而在于你长时间日常使用Google等互联网产品的时候，它能给大家带来细致的小确幸。
+让AI不只是聊天，让ChatGPT更有用。","https://x.com/linglingfa/status/1631223068516552704","AI & Machine Learning"
+"Julian (Jiayuan) Zhang","Julian (Jiayuan) Zhang","2023-02-28T04:31:19.000Z","微软刚刚发布了多模态大语言模型的论文：Language Is Not All You Need
+
+模型命名为：MOSMOS-1
+
+论文地址：https://arxiv.org/pdf/2302.14045.pdf…","https://x.com/tisoga/status/1630425389117079552","AI & Machine Learning"
+"orange.ai","orange.ai","2023-02-26T14:29:44.000Z","斯坦福的课件，清晰地讲解  Prompting, Instruction Finetuning, and RLHF
+讲的是非常好。
+看完大概一小时。
+https://web.stanford.edu/class/cs224n/slides/cs224n-2023-lecture11-prompting-rlhf.pdf?continueFlag=3a2d0ebeb780301d86fd8485c9416eed…","https://x.com/oran_ge/status/1629851212412780544","General Tech"
+"LE","LE","2023-02-23T17:04:01.000Z","关于订阅海外服务充值的方案，我使用下来感觉还是 nobepay 的最为简单，操作上毫无难度，不需要使用虚拟货币充值，用微信实名认证后，直接支付宝充值开信用卡即可。","https://x.com/lewangx/status/1628802873013465088",""
+"Rainier","Rainier","2023-02-22T21:50:17.000Z","这个还是缺了很多东西：1.如果这个IM是服务于全球的。那么user shadding怎么做？user roaming ，消息roaming怎么做？2. 支持不支持离线消息？ 离线保持多久？存储结构又怎么做？如何保持一致性？性价比如何保持最高？数据丢失了怎么处理？3.支持不支持图片，视频，怎么做？IM系统 是非常复杂的系统 1/n","https://x.com/mtrainier2020/status/1628512528052674560",""
+"倪爽","倪爽","2023-02-22T18:14:35.000Z","Notion AI 正式向所有人开放了
+
+http://notion.ai
+
+在这个“Waiting list 之年”里迎来又一个好消息！
+
+Notion AI 基于 GPT-3 人工智能模型，能帮大家提高使用 Notion 的效率：
+
+- 为笔记创建摘要、要点
+- 改写现有文档，使之更清晰
+- 翻译
+- 头脑风暴、创建草稿
+…","https://x.com/nishuang/status/1628458242757066752","AI & Machine Learning|Productivity Tools"
+"倪爽","倪爽","2023-02-22T14:28:38.000Z","怎么自己动手，用 GPT 建立个人/独立知识库
+
+1/
+
+作者是产品设计师，借助 GPT-3 API，把自己的用户研究资料传统数据库，变成了像 ChatGPT 一样，能用聊天方式、模糊地检索和查询资料的 AI 知识库
+
+我看了一下，似乎不难
+
+文字教程：
+https://uxdesign.cc/i-built-an-ai-that-answers-questions-based-on-my-user-research-data-7207b052e21c…
+
+视频教程：
+https://youtube.com/watch?v=vDZAZuaXf48…","https://x.com/nishuang/status/1628401383408893952","AI & Machine Learning|Programming & Development|Design & UX"

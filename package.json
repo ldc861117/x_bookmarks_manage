@@ -1,0 +1,31 @@
+{
+  "name": "x-bookmarks-scraper",
+  "version": "1.0.0",
+  "description": "Systematic scraper for X.com bookmarks with categorization and documentation",
+  "main": "run_scraper.js",
+  "scripts": {
+    "start": "node run_scraper.js",
+    "scrape": "node run_scraper.js"
+  },
+  "keywords": [
+    "scraper",
+    "x-twitter",
+    "bookmarks",
+    "automation",
+    "playwright"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0-rc.12",
+    "express": "^5.1.0",
+    "js-yaml": "^4.1.0",
+    "json2csv": "^6.0.0-alpha.2",
+    "playwright": "^1.40.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}

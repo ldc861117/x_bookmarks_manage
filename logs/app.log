@@ -1,0 +1,14 @@
+{"level":"info","message":"Starting bookmark scraping process..."}
+{"level":"info","message":"Successfully extracted 155 bookmarks."}
+{"level":"info","message":"Categorizing bookmarks..."}
+{"level":"info","message":"Successfully categorized bookmarks."}
+{"level":"info","message":"Generating CSV..."}
+{"level":"info","message":"Successfully generated CSV file."}
+{"level":"info","message":"Bookmark scraping process completed successfully."}
+{"level":"info","message":"Starting bookmark scraping process..."}
+{"level":"info","message":"Successfully extracted 390 bookmarks."}
+{"level":"info","message":"Categorizing bookmarks..."}
+{"level":"info","message":"Successfully categorized bookmarks."}
+{"level":"info","message":"Generating CSV..."}
+{"level":"info","message":"Successfully generated CSV file."}
+{"level":"info","message":"Bookmark scraping process completed successfully."}
